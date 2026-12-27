@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {modules,lessons,games,alerts} from '../assets/content.mjs';
+import {startGame,decide,result} from '../assets/game.mjs';
+const unique=xs=>assert.equal(new Set(xs).size,xs.length);
+unique(modules.map(m=>m.id));unique(lessons.map(l=>l.id));unique(games.map(g=>g.id));unique(alerts.map(a=>a.id));
+assert.equal(modules.reduce((n,m)=>n+m.hours,0),360);
+for(const m of modules){assert.ok(m.title&&m.desc&&m.project&&m.sources.length&&m.lessons.length>=2);for(const [title,url] of m.sources){assert.ok(title);assert.equal(new URL(url).protocol,'https:')}
+ for(const l of m.lessons){assert.ok(l.id&&l.title&&l.objective&&l.example&&l.question&&l.explanation);assert.ok(Array.isArray(l.text)?l.text.length&&l.text.every(t=>t.length>30):l.text.length>30);assert.ok(Number.isInteger(l.answer)&&l.answer>=0&&l.answer<l.options.length);assert.equal(l.options.length,3)}}
+for(const g of games){assert.equal(g.rounds.length,3);assert.ok(g.title&&g.brief);let s=startGame();for(const round of g.rounds){assert.equal(round.choices.length,3);for(const c of round.choices){assert.ok(c.label&&c.why);assert.ok(Number.isInteger(c.cost)&&c.cost>=0&&c.cost<=8);assert.ok(Number.isFinite(c.points))};const best=round.choices.reduce((a,b,i)=>b.points>round.choices[a].points?i:a,0);s=decide(g,s,best)}assert.ok(result(g,s).passed,g.id)}
+for(const id of ['cia','ethics','identity','soc'])assert.ok(lessons.some(l=>l.id===id));
+for(const id of ['a1','a2','a3'])assert.ok(alerts.some(a=>a.id===id));
+const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');for(const id of ['modulePicker','moduleTitle','lessonList','lesson','gamePicker','gamePanel','gameSummary','alerts','investigation','authDialog','xpCount'])assert.ok(html.includes('id="'+id+'"'),id);
+console.log('Gate curricular: '+modules.length+' módulos, '+lessons.length+' aulas, '+games.length+' missões; IDs, gabaritos, fontes, orçamento e contratos HTML válidos.');

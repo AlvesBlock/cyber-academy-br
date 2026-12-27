@@ -1,0 +1,10 @@
+# Changelog
+## 1.1
+- Currículo com 12 módulos, 33 aulas e projetos propostos.
+- 11 aulas aprofundadas no módulo introdutório.
+- Cyber Arena: 12 missões com 3 decisões, orçamento, pontuação e feedback.
+- Progresso e XP idempotentes; IDs e chaves anteriores preservados.
+- SOC original mantido. Firebase continua dependente de configuração externa.
+- Harness com template, validador, testes e plano pedagógico.
+## 1.0
+Portal aberto, quatro aulas, três alertas SOC, login opcional preparado.

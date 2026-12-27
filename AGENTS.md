@@ -6,3 +6,10 @@
 - Cada missão exige escopo, evidências seguras, critérios de sucesso e remediação.
 - Execute `node --test tests/*.test.mjs`, verifique HTML, links, sintaxe e fluxo manual antes de publicar.
 - Atualize docs/ROADMAP.md e README quando houver mudança funcional. Nunca declare integração externa validada sem teste real.
+
+## V1.1 / fluxo permanente
+- Use docs/CURRICULUM.md como plano pedagógico e docs/ARCHITECTURE.md como contrato técnico.
+- Abra harness/TASK_TEMPLATE.md para especificar novas features e siga harness/README.md para os gates.
+- Antes de publicar: `node scripts/validate.mjs` e `node --test tests/*.test.mjs`. Execute checks de sintaxe e registre impedimentos de E2E.
+- Identificadores de conteúdo são contratos persistidos. Preserve IDs antigos e não reinicie XP do aluno.
+- Diferencie horas-meta de horas entregues e formação livre de titulação reconhecida.

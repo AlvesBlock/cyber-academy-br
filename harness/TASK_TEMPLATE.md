@@ -1,0 +1,12 @@
+# Spec de tarefa
+- ID e objetivo:
+- Contexto e fontes:
+- Escopo / fora de escopo:
+- Contratos e módulos:
+- Requisitos de segurança e privacidade:
+- Critérios de aceite observáveis:
+- Plano de teste (unitário, regressão, E2E, revisão pedagógica):
+- Licença e proveniência:
+- Compatibilidade de IDs e progresso:
+- Evidências de validação:
+- Limitações e próximos passos:
