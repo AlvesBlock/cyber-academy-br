@@ -1,3 +1,4 @@
+import {staticPix} from './pix.mjs';
 export const RATE=180;
 // Horas estimadas de trabalho futuro, não carga horária do curso ou valores arrecadados.
 export const milestones=[
@@ -12,7 +13,9 @@ export const milestones=[
 ];
 export const supportKey='5c90d52c-78df-4392-97af-33eb4262b811';
 export const contactUrl='https://chalves.netlify.app/';
-export const pixPayload=null; // Preencher somente a partir de dados do recebedor confirmados.
-export const pixImage=null;
+export const pixRecipient='CARLOS H ALVES';
+export const pixCity='RIO DE JANEIRO';
+export const pixPayload=staticPix({key:supportKey,name:pixRecipient,city:pixCity});
+export const pixImage='./assets/pix-apoio.svg';
 export const totalHours=milestones.reduce((sum,m)=>sum+m.hours,0);
 export const totalBudget=totalHours*RATE;

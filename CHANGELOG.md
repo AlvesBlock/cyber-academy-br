@@ -19,3 +19,4 @@ Portal aberto, quatro aulas, três alertas SOC, login opcional preparado.
 - Estados e erros de autenticação e documentação de configuração Google/GitHub. Login real e sincronização pendentes.
 - Backlog até V4.0, desenho de persistência Sheets, certificação e comunidade, contratos e gates atualizados.
 - Página Apoiar: contribuição voluntária, estimativas por release e portfólio externo. Não há checkout nem dados fictícios de arrecadação.
+- QR Pix estático para apoio voluntário sem valor fixo, código copia e cola e testes de estrutura/CRC; leitura bancária ainda não homologada.

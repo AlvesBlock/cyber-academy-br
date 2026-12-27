@@ -1,0 +1,4 @@
+// BR Code estático, sem valor fixo. ASCII e limites EMV explícitos.
+const tlv=(id,value)=>{if(!/^\d{2}$/.test(id)||!/^[\x20-\x7E]+$/.test(value)||value.length>99)throw Error('Campo Pix inválido');return id+String(value.length).padStart(2,'0')+value};
+export function crc16(text){let crc=0xffff;for(const byte of new TextEncoder().encode(text)){crc^=byte<<8;for(let i=0;i<8;i++)crc=((crc&0x8000)?(crc<<1)^0x1021:crc<<1)&0xffff}return crc.toString(16).padStart(4,'0').toUpperCase()}
+export function staticPix({key,name,city}){if(!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(key)||!/^[A-Z0-9 ]{1,25}$/.test(name)||!/^[A-Z0-9 ]{1,15}$/.test(city))throw Error('Dados Pix inválidos');const body=tlv('00','01')+tlv('26',tlv('00','br.gov.bcb.pix')+tlv('01',key))+tlv('52','0000')+tlv('53','986')+tlv('58','BR')+tlv('59',name)+tlv('60',city)+tlv('62',tlv('05','***'))+'6304';return body+crc16(body)}
