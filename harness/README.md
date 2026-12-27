@@ -14,3 +14,4 @@
 - Cenários fictícios e autorizados; não direcionar operações contra infraestrutura externa.
 - Nenhuma chave privada, credencial ou dados pessoais.
 - Gate humano: precisão técnica, complexidade, licença e adequação pedagógica não são comprovadas por esquema.
+- Avaliações: preservar IDs e versão, quatro alternativas distintas, uma correta, justificativa e vínculo curricular. Manter matriz balanceada e testar 65/70%, entrega completa, embaralhamento, restauração e isolamento por identidade.

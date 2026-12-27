@@ -33,3 +33,6 @@ Conceito → exemplo → recuperação ativa (quiz) → decisão em cenário fic
 - CISA KEV: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 
 Aulas e jogos são autorais; as referências são links de aprofundamento, não cópias. Não importar conteúdos de terceiros sem validar licença por artefato. Revisão técnica humana recomendada antes de anunciar formação integral.
+
+## Diagnóstico V1.2
+Três provas de 20 questões com dificuldade progressiva, cinco competências e feedback por módulo. Aprovação pedagógica de 70%; não equivale a exame supervisionado. Consulte ASSESSMENTS.md.

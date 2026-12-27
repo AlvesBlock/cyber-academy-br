@@ -12,3 +12,10 @@ for(const id of ['cia','ethics','identity','soc'])assert.ok(lessons.some(l=>l.id
 for(const id of ['a1','a2','a3'])assert.ok(alerts.some(a=>a.id===id));
 const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');for(const id of ['modulePicker','moduleTitle','lessonList','lesson','gamePicker','gamePanel','gameSummary','alerts','investigation','authDialog','xpCount'])assert.ok(html.includes('id="'+id+'"'),id);
 console.log('Gate curricular: '+modules.length+' módulos, '+lessons.length+' aulas, '+games.length+' missões; IDs, gabaritos, fontes, orçamento e contratos HTML válidos.');
+const {exams,domains}=await import('../assets/assessment-content.mjs');
+const {newAttempt,answer,grade}=await import('../assets/assessment-engine.mjs');
+assert.deepEqual(exams.map(e=>e.id),['basic','intermediate','advanced']);
+unique(exams.flatMap(e=>e.questions.map(q=>q.id)));
+for(const exam of exams){assert.equal(exam.questions.length,20);for(const d of Object.keys(domains))assert.equal(exam.questions.filter(q=>q.domain===d).length,4);let attempt=newAttempt(exam,()=>0);for(const q of exam.questions){assert.ok(modules.some(m=>m.id===q.module)&&q.explanation&&q.prompt);assert.equal(q.options.length,4);unique(q.options);assert.ok(q.options[q.answer]);attempt=answer(exam,attempt,q.id,q.answer)}assert.equal(grade(exam,attempt).percentage,100)}
+assert.ok(html.includes('id="assessmentApp"')&&html.includes('href="#avaliacoes"'));
+console.log('Gate avaliativo: 3 níveis, 60 questões, 5 competências equilibradas e gabaritos válidos.');

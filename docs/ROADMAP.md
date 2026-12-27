@@ -10,3 +10,6 @@ Referências: NICE, OWASP, MITRE ATT&CK, CISA KEV, OTRF. Auditoria de licença o
 ## V1.1 — trilha de formação
 Entregue: 12 módulos, 33 aulas (11 em M01), 12 missões com 36 decisões e 3 triagens SOC preservadas. Projetos propostos em cada módulo. Meta futura 360h, não certificado reconhecido.
 Próximos incrementos: aprofundar M02–M12, adicionar exercícios multiquestão, simuladores específicos (rede, logs, matriz de risco, código, IA), rubricas e testes de projeto; integrar fontes autorizadas e labs locais após revisão de segurança. Autenticação permanece aguardando configuração Firebase. Consulte CURRICULUM.md e ARCHITECTURE.md.
+
+## V1.2 — avaliação diagnóstica
+Três provas (Básico, Intermediário, Avançado), 60 questões autorais, correção comentada, análise por competência, histórico local e retomada. Próximos passos: banco maior, amostragem por competência, revisão especializada e calibração pedagógica, avaliações práticas e sincronização segura. Ver ASSESSMENTS.md.

@@ -6,3 +6,6 @@ Exibição de texto de conteúdo escapada. Cenários sintéticos sem rede e sem 
 
 ## Evolução
 Conteúdo separado por módulo quando crescer; esquema validado, E2E no CI, revisão de conteúdo e accesibilidade. Simuladores específicos de cada área além do jogo de escolhas; laboratório real opt-in isolado, portas locais e sem alvo externo. Planejar sincronização e avaliações de projetos apenas com política de dados e segurança aprovadas.
+
+## V1.2 — avaliações diagnósticas
+Módulos assessment-content/engine/ui separados; banco versionado e chaves de rascunho e resultados isoladas por identidade. As avaliações não modificam XP nem progresso das aulas. O motor calcula notas e competências; UI exibe correção apenas após entrega. O armazenamento e o gabarito são client-side, sem garantia contra adulteração nem supervisão formal. Ver docs/ASSESSMENTS.md.

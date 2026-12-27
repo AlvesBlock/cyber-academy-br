@@ -2,6 +2,7 @@ import {modules,tracks,lessons,games,alerts} from './content.mjs';
 import {loadProgress,complete,score} from './progress.mjs';
 import {startGame,decide,result,PASS_POINTS} from './game.mjs';
 import {connectAuth} from './auth.mjs';
+import {initAssessment} from './assessment-ui.mjs';
 const $=id=>document.getElementById(id);
 const escape=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const E=escape;
@@ -32,5 +33,6 @@ for(const p of ['google','github'])$(p).onclick=async()=>{if(!auth)return;$(p).d
 $('logout').onclick=async()=>{try{await auth.logout()}catch{authUI('Não foi possível sair. Tente novamente.')}};
 for(const [id,list] of [['modulePicker',modules],['gamePicker',games]])for(const x of list){const o=document.createElement('option');o.value=x.id;o.textContent=x.id.toUpperCase()+' · '+x.title;$(id).append(o)}
 $('modulePicker').onchange=e=>selectModule(modules.findIndex(m=>m.id===e.target.value));$('gamePicker').onchange=e=>selectGame(games.findIndex(g=>g.id===e.target.value));
+const assessment=initAssessment($('assessmentApp'),storage,key,id=>{const i=modules.findIndex(m=>m.id===id);if(i>=0){selectModule(i);location.hash='aulas';$('modulePicker').focus()}});
 $('search').oninput=showTracks;showTracks();showLesson();showGame();showAlert();updateStats();authUI();
-connectAuth(next=>{user=next;key='cyberacademy:v1:'+(user?'account:'+user.uid:'visitor');progress=loadProgress(storage,key);gameState=startGame();updateStats();showTracks();showLesson();showGame();showAlert();authUI()}).then(client=>{auth=client;authUI()}).catch(()=>authUI('Serviço de autenticação indisponível. Você pode estudar como visitante.'));
+connectAuth(next=>{user=next;key='cyberacademy:v1:'+(user?'account:'+user.uid:'visitor');progress=loadProgress(storage,key);assessment.setIdentity(key);gameState=startGame();updateStats();showTracks();showLesson();showGame();showAlert();authUI()}).then(client=>{auth=client;authUI()}).catch(()=>authUI('Serviço de autenticação indisponível. Você pode estudar como visitante.'));

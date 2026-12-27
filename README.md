@@ -8,3 +8,6 @@ GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root). Os camin
 
 ## V1.1 — formação progressiva
 12 módulos, 33 aulas, 12 missões com orçamento e consequências, SOC simulado preservado. M01 tem 11 aulas aprofundadas; M02–M12 são introduções iniciais a áreas avançadas. A meta futura de 360h inclui projetos e prática; não se trata de pós-graduação reconhecida. Consulte docs/CURRICULUM.md, docs/ARCHITECTURE.md e harness/README.md. Valide com `node scripts/validate.mjs` e `node --test tests/*.test.mjs`.
+
+## V1.2 — avaliações
+Três provas diagnósticas com 20 questões cada, ordem embaralhada, rascunho local, correção comentada, nota por competência e recomendações de módulos. Consulte docs/ASSESSMENTS.md.

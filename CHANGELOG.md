@@ -1,4 +1,8 @@
 # Changelog
+## 1.2
+- Aba Avaliações: três provas gerais de 20 questões, 5 competências, nota e gabarito comentado.
+- Rascunho, histórico local por identidade, recomendações e navegação mobile.
+- Gate e testes específicos do motor avaliativo.
 ## 1.1
 - Currículo com 12 módulos, 33 aulas e projetos propostos.
 - 11 aulas aprofundadas no módulo introdutório.
