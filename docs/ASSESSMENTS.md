@@ -17,3 +17,6 @@ Questões e alternativas são embaralhadas a cada nova tentativa, preservando ID
 - Referências curriculares em CURRICULUM.md. Não importar bancas protegidas. Revisar tecnicamente gabaritos e distratores em cada PR.
 ## Gate de aceite
 60 IDs únicos, 20 por nível e quatro por competência; respostas válidas, sequência embaralhada preservando chave, nota 65/70 na fronteira, rejeição de entrega incompleta, histórico máximo, avaliação por competência, migração/isolamento da identidade, navegação por teclado e responsividade. Executar validador e testes. Inspecionar o fluxo no navegador quando disponível.
+
+## V1.3A — painel
+Histórico até dez por nível, último/melhor e competências da última prova concluída (não mistura níveis). Painel reflete alterações em memória; nenhum resultado enviado à nuvem. Importação consentida de visitante não copia provas. Exames de competência futuros são separados e descritos em CERTIFICATION.md.

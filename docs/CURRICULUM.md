@@ -36,3 +36,6 @@ Aulas e jogos são autorais; as referências são links de aprofundamento, não 
 
 ## Diagnóstico V1.2
 Três provas de 20 questões com dificuldade progressiva, cinco competências e feedback por módulo. Aprovação pedagógica de 70%; não equivale a exame supervisionado. Consulte ASSESSMENTS.md.
+
+## Evolução V1.3–4.0
+Minha evolução mostra conclusões reais e diagnóstico da última prova por competência (não equivale a domínio profissional). Meta de 360h a aferir por atividades, laboratórios e projetos, com rubricas e revisão técnica. Aprofundamento M02–M12 em BACKLOG.md E01–E07; certificação própria em CERTIFICATION.md. Nenhuma hora nova é declarada pela feature de identidade.

@@ -1,10 +1,20 @@
-# Login social
-1. Crie um projeto Firebase sob a conta do mantenedor, registre um Web App e habilite Authentication.
-2. Habilite Google (selecione e-mail de suporte). Em GitHub Settings > Developer settings > OAuth Apps, crie um OAuth App para a academia, com URL pública do site e o callback fornecido pelo Firebase, no formato https://PROJECT_ID.firebaseapp.com/__/auth/handler.
-3. Insira Client ID e Client Secret do GitHub apenas no painel Firebase, nunca em código, commits ou mensagens. Habilite o provedor GitHub no Firebase.
-4. Em Authentication > Settings > Authorized domains, adicione alvesblock.github.io; use projeto separado para desenvolvimento local.
-5. Copie somente o objeto público firebaseConfig do Web App para assets/config.mjs, substituindo null. O SDK é carregado sob demanda da CDN oficial. A integração solicita somente o login, sem escopos extras. Se popup bloquear em mobile, informe o aluno e teste o fluxo em aparelhos reais antes de declarar suporte.
-6. Teste Google e GitHub, restauração após refresh, logout, erro/cancelamento de popup e conta com e-mail coincidente. O Firebase exige tratamento explícito de vinculação se houver colisão; não mescle identidades automaticamente. As contas são persistidas pelo SDK; progresso continua local por UID (sem sincronização). Não habilite Firestore até criar regras de acesso por UID e testes de isolamento.
-7. Revise políticas de privacidade, exclusão de contas e canal de suporte antes de anunciar login em produção. Verifique cotas e termos do provedor.
+# Ativação de identidade digital (Firebase)
+Estado: SDK preparado; assets/config.mjs contém null enquanto não houver configuração real. Login nunca é simulado. V1.3A permite estudo e dashboard local sem conta. Login não ativa sincronização em nuvem automaticamente.
 
-Referências: https://firebase.google.com/docs/auth/web/google-signin e https://firebase.google.com/docs/auth/web/github-auth
+## Passos do mantenedor
+1. Abra https://console.firebase.google.com/ e crie projeto próprio (ex.: cyber-academy-br, se disponível). Analytics é opcional; não é necessário billing para começar com os provedores sociais padrão. Não crie Firestore nesta etapa; estamos investigando Sheets.
+2. Configurações do projeto > Geral > Seus aplicativos > ícone Web (</>) > registre `Cyber Academy Brasil`. Hosting Firebase não necessário. Copie o objeto **firebaseConfig** do SDK web (apiKey, authDomain, projectId, appId e demais campos públicos fornecidos), não arquivos de conta de serviço. Ele é configuração de cliente, não uma credencial administrativa; proteja quotas e regras e não use a API key como autenticação.
+3. Authentication > Get started > Sign-in method: habilite Google, escolha nome público e e-mail de suporte, salve.
+4. Authentication > Settings > Authorized domains: adicione `alvesblock.github.io` (sem https e sem caminho). Use projeto separado para ambiente local/staging; não adicione localhost à produção.
+5. GitHub: https://github.com/settings/developers > OAuth Apps > New OAuth App. Nome Cyber Academy Brasil; Homepage URL `https://alvesblock.github.io/cyber-academy-br/`; Authorization callback URL copie exatamente o exibido no Firebase, normalmente `https://PROJECT_ID.firebaseapp.com/__/auth/handler`.
+6. Gere Client Secret e informe Client ID e Client Secret **diretamente** no Firebase Authentication > GitHub; habilite o provedor. Nunca envie segredo por chat, Git, screenshots ou frontend. Não solicitar escopos de repositórios.
+7. Envie ao mantenedor/desenvolvedor somente o firebaseConfig público e confirmação dos domínios/provedores. Substituir `null` em assets/config.mjs, revisar diff, executar gates e publicar. Não inventar credenciais.
+
+## Aceite real I03
+- Logar com Google e GitHub em desktop e mobile, inclusive Chrome Android; refresh restaura usuário; logout volta a visitante; credenciais de outro método não são fundidas automaticamente.
+- Testar popup cancelado/bloqueado, provedor desligado, domínio não autorizado, rede indisponível. Não usar redirect sem verificar requisitos de domínios e armazenamento de navegadores. Se necessário, desenhar método alternativo após teste.
+- Duas contas reais de teste não se misturam; validar isolamento de UI e importação consentida de progresso de visitante (só conclusões, não provas). Logout não apaga histórico local. LocalStorage não constitui fronteira contra pessoa com acesso ao dispositivo.
+- Antes de sincronizar, exigir verificação de token e autorização server-side descritas em PERSISTENCE.md; login social não é comprovação civil.
+- Revisar suporte, privacidade, exclusão de conta e quotas. Sem ativação de produção até homologação.
+
+Fontes: https://firebase.google.com/docs/auth/web/google-signin ; https://firebase.google.com/docs/auth/web/github-auth ; https://firebase.google.com/docs/auth/faq-and-troubleshooting ; https://firebase.google.com/docs/auth/admin/verify-id-tokens .

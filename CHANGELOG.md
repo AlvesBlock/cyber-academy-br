@@ -12,3 +12,10 @@
 - Harness com template, validador, testes e plano pedagógico.
 ## 1.0
 Portal aberto, quatro aulas, três alertas SOC, login opcional preparado.
+
+## 1.3 — Fundação da identidade e Minha evolução
+- Painel local por identidade: módulos, aulas, missões, SOC, XP, histórico e competências da última prova.
+- Importação explícita e idempotente das conclusões do visitante para conta autenticada, sem mesclar provas.
+- Estados e erros de autenticação e documentação de configuração Google/GitHub. Login real e sincronização pendentes.
+- Backlog até V4.0, desenho de persistência Sheets, certificação e comunidade, contratos e gates atualizados.
+- Página Apoiar: contribuição voluntária, estimativas por release e portfólio externo. Não há checkout nem dados fictícios de arrecadação.

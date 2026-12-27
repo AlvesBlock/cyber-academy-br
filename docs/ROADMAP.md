@@ -1,15 +1,21 @@
-# Plano de evolução
-V1: portal aberto, fundamentos, quiz, XP local, SOC simulado, login opcional preparado.
-V1.1: conteúdo versionado com esquema, busca ampliada, acessibilidade e repetição espaçada.
-V2: AppSec/Web/API Security, desafios autorais, integração isolada com OWASP Juice Shop e crAPI.
-V3: SOC, análise de eventos, estudos de casos públicos, CTI com dados licenciados.
-V4: Lab Runner opt-in, Docker isolado, escopo fixo, sem execução arbitrária ou acesso à rede externa. Wazuh opcional.
-V5: Cyber Range remoto, controle de custos, isolamento por usuário, progresso sincronizado e gestão de competições.
-Referências: NICE, OWASP, MITRE ATT&CK, CISA KEV, OTRF. Auditoria de licença obrigatória antes da importação. Conteúdo de plataformas comerciais é referência, não cópia.
+# Roadmap de produto
+Backlog executável: [BACKLOG.md](BACKLOG.md). Arquitetura e limites: [ARCHITECTURE.md](ARCHITECTURE.md). Meta: academia aberta com formação, prática, credenciais, colaboração e carreira, sem equiparação formal a pós-graduação.
 
-## V1.1 — trilha de formação
-Entregue: 12 módulos, 33 aulas (11 em M01), 12 missões com 36 decisões e 3 triagens SOC preservadas. Projetos propostos em cada módulo. Meta futura 360h, não certificado reconhecido.
-Próximos incrementos: aprofundar M02–M12, adicionar exercícios multiquestão, simuladores específicos (rede, logs, matriz de risco, código, IA), rubricas e testes de projeto; integrar fontes autorizadas e labs locais após revisão de segurança. Autenticação permanece aguardando configuração Firebase. Consulte CURRICULUM.md e ARCHITECTURE.md.
+| Release | Entrega | Situação |
+|---|---|---|
+| 1.0 | Fundação aberta, quizzes, XP local, SOC sintético, login preparado | Entregue |
+| 1.1 | 12 módulos, 33 aulas, 12 missões, 3 triagens SOC, harness | Entregue |
+| 1.2 | 3 diagnósticos, 60 questões, histórico local e correção | Entregue |
+| 1.3A | Minha evolução, identidade local, importação visitor consentida, erros de login | Implementação local; integração real pendente |
+| 1.3B | Ativar Firebase social, validar transporte/API Sheets privado | Depende do administrador |
+| 1.4 | Sincronização, gestão do aluno, privacidade, administração e E2E | Planejado |
+| 1.5 | Comunidade e colaboração | Planejado |
+| 2.0 | Currículo aprofundado, jogos específicos, laboratórios isolados e projetos | Planejado |
+| 2.1 | Certificação própria verificável, exames privados e prática | Planejado |
+| 2.2 | Carreira, portfólio, oportunidades, PWA | Planejado |
+| 3.0 | Cyber Range, SOC virtual, competição, escala | Planejado |
+| 4.0 | Tutor IA, adaptação, auditoria de maturidade e manutenção contínua | Planejado |
 
-## V1.2 — avaliação diagnóstica
-Três provas (Básico, Intermediário, Avançado), 60 questões autorais, correção comentada, análise por competência, histórico local e retomada. Próximos passos: banco maior, amostragem por competência, revisão especializada e calibração pedagógica, avaliações práticas e sincronização segura. Ver ASSESSMENTS.md.
+O plano gratuito tem limites; aferir consumo e riscos antes de operações remotas ou IA. Sem prometer custo zero permanente. O esforço-meta de 360h exige validação de conteúdo e prática, não decorre da contagem atual de aulas.
+
+Sustentabilidade transversal: página de apoio voluntário e roadmap com estimativas de esforço futuro na V1.3A; prestação de contas agregada após política e registros reais. Ver SUSTAINABILITY.md.

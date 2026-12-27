@@ -13,3 +13,4 @@
 - Antes de publicar: `node scripts/validate.mjs` e `node --test tests/*.test.mjs`. Execute checks de sintaxe e registre impedimentos de E2E.
 - Identificadores de conteúdo são contratos persistidos. Preserve IDs antigos e não reinicie XP do aluno.
 - Diferencie horas-meta de horas entregues e formação livre de titulação reconhecida.
+- Backlog diretor: docs/BACKLOG.md; contratos de identidade e persistência em docs/AUTH.md e docs/PERSISTENCE.md. Não publicar planilhas, tokens, dados pessoais, gabaritos formais nem marcar integração externa como operacional sem evidência. Preservar modo visitante e impor consentimento para importação/migração. Atualizar backlog, arquitetura, privacidade e gates conforme a alteração.

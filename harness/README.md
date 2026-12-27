@@ -15,3 +15,8 @@
 - Nenhuma chave privada, credencial ou dados pessoais.
 - Gate humano: precisão técnica, complexidade, licença e adequação pedagógica não são comprovadas por esquema.
 - Avaliações: preservar IDs e versão, quatro alternativas distintas, uma correta, justificativa e vínculo curricular. Manter matriz balanceada e testar 65/70%, entrega completa, embaralhamento, restauração e isolamento por identidade.
+- V1.3+: leia BACKLOG.md, AUTH.md e PERSISTENCE.md; selecione ID e aceite, registre dependências, decisões e status (implementado localmente ≠ integração homologada).
+- Identidade: duas contas, visitante, logout, refresh, colisão, popup e rede; sem união automática; importação explícita preserva origem e não inclui provas. Dashboard usa catálogo válido e histórico real, sem métricas inventadas. Testar isolamento E2E antes de declarar login operacional.
+- Persistência: token verificado no servidor, nunca UID fornecido pelo cliente, planilha privada, testes de concorrência, idempotência, quotas, fórmulas, backup e revogação. Se integração não verificável, manter local sem indicar sincronização.
+- Certificação: gabarito formal privado, controle de acesso e correção server-side, critérios e evidências, emissão/revogação auditáveis; diagnóstico não certifica. Comunidade: moderação, consentimento e privacidade.
+- Sustentabilidade: testar somas e valores, manter apoio voluntário separado de serviços externos, não criar checkout Pages; confirmar recebedor/payload Pix antes de gerar QR. Nunca afirmar arrecadação sem evidência. Atualizar SUSTAINABILITY.md.

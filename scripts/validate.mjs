@@ -19,3 +19,6 @@ unique(exams.flatMap(e=>e.questions.map(q=>q.id)));
 for(const exam of exams){assert.equal(exam.questions.length,20);for(const d of Object.keys(domains))assert.equal(exam.questions.filter(q=>q.domain===d).length,4);let attempt=newAttempt(exam,()=>0);for(const q of exam.questions){assert.ok(modules.some(m=>m.id===q.module)&&q.explanation&&q.prompt);assert.equal(q.options.length,4);unique(q.options);assert.ok(q.options[q.answer]);attempt=answer(exam,attempt,q.id,q.answer)}assert.equal(grade(exam,attempt).percentage,100)}
 assert.ok(html.includes('id="assessmentApp"')&&html.includes('href="#avaliacoes"'));
 console.log('Gate avaliativo: 3 níveis, 60 questões, 5 competências equilibradas e gabaritos válidos.');
+assert.ok(html.includes('id="dashboardApp"')&&html.includes('href="#evolucao"'));
+for(const p of ['BACKLOG','AUTH','PERSISTENCE','CERTIFICATION','COMMUNITY'])assert.ok(fs.readFileSync(new URL('../docs/'+p+'.md',import.meta.url),'utf8').length>500);
+console.log('Gate V1.3: dashboard, navegação e contratos de evolução presentes.');

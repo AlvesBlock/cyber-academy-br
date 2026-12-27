@@ -1,2 +1,3 @@
 # Segurança
 Reporte vulnerabilidades do portal por meio do recurso privado de reporte do GitHub quando habilitado, ou solicite canal privado ao mantenedor sem divulgar dados sensíveis. Não teste sistemas externos. Os exercícios da V1 são exclusivamente dados sintéticos e não executam ataques.
+- O dashboard não é uma fronteira de segurança para acesso físico ao navegador. Dados locais e diagnósticos não autenticam competências. Persistência remota exige autorização server-side. Apoio Pix: confirme o destinatário no banco; não solicite dados bancários de visitantes ou aceite pedidos de troca de chave não verificados.

@@ -11,3 +11,8 @@ GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root). Os camin
 
 ## V1.2 — avaliações
 Três provas diagnósticas com 20 questões cada, ordem embaralhada, rascunho local, correção comentada, nota por competência e recomendações de módulos. Consulte docs/ASSESSMENTS.md.
+
+## V1.3 — Minha evolução
+Painel individual local com métricas reais, módulos, diagnóstico e histórico; importação voluntária de conclusões do visitante para conta autenticada; login social preparado com mensagens de erro. Não há sincronização ou Firebase ativo até configuração e homologação. Consulte [AUTH](docs/AUTH.md), [PERSISTENCE](docs/PERSISTENCE.md), [BACKLOG](docs/BACKLOG.md), [ROADMAP](docs/ROADMAP.md), [CERTIFICATION](docs/CERTIFICATION.md), [COMMUNITY](docs/COMMUNITY.md). Próximo gate: configurar provedores e validar API privada Sheets/Apps Script ou adapter alternativo seguro.
+
+Apoio voluntário: [contribuir.html](contribuir.html) e [SUSTAINABILITY.md](docs/SUSTAINABILITY.md), com estimativas de desenvolvimento, não vendas nem garantia de prazo.

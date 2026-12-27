@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {dashboardData,mergeProgress} from '../assets/dashboard.mjs';
+import {blankAssessments,newAttempt,grade} from '../assets/assessment-engine.mjs';
+import {exams} from '../assets/assessment-content.mjs';
+import {modules} from '../assets/content.mjs';
+import {authErrorMessage} from '../assets/auth.mjs';
+const empty={lessons:[],games:[],alerts:[]};
+test('dashboard zero e próxima etapa reais',()=>{const d=dashboardData(empty,blankAssessments());assert.equal(d.xp,0);assert.equal(d.totalLessons,33);assert.equal(d.completedModules,0);assert.equal(d.next,modules[0].id);assert.equal(d.latest,null);assert.ok(d.competencies.every(c=>c.part===null))});
+test('merge idempotente do visitante filtra IDs inválidos e preserva origem',()=>{const a={lessons:['cia','fake'],games:[],alerts:['a1']},b={lessons:['cia','ethics'],games:[modules[0].id],alerts:['a1']};const d=mergeProgress(a,b);assert.deepEqual(d,mergeProgress(d,b));assert.equal(d.lessons.length,2);assert.equal(d.games.length,1);assert.equal(a.lessons.length,2);assert.equal(a.lessons[1],'fake');assert.equal(b.lessons.length,2);assert.equal(dashboardData(d,blankAssessments()).xp,400)});
+test('módulo concluído depende de aula e missão',()=>{const m=modules[0],p={...empty,lessons:m.lessons.map(l=>l.id)};assert.equal(dashboardData(p,blankAssessments()).completedModules,0);assert.equal(dashboardData({...p,games:[m.id]},blankAssessments()).completedModules,1)});
+test('competências correspondem exclusivamente à última prova por data',()=>{const a=blankAssessments();for(const [i,e] of exams.entries()){const t='2026-12-'+(20+i)+'T00:00:00.000Z';const x=newAttempt(e,()=>0,t);x.answers=Object.fromEntries(e.questions.map(q=>[q.id,q.answer]));a.history[e.id]=[grade(e,x,t)]}const d=dashboardData(empty,a);assert.equal(d.level,'advanced');assert.equal(d.latest.examId,'advanced');assert.equal(d.history.length,3);assert.ok(d.competencies.every(c=>c.part.correct===4))});
+test('erros de login não expõem mensagens brutas',()=>{assert.match(authErrorMessage({code:'auth/popup-blocked'}),/bloqueou/);assert.match(authErrorMessage({code:'auth/account-exists-with-different-credential'}),/não são unidas/);assert.ok(!authErrorMessage({message:'secret'}).includes('secret'))});
+
+test('roadmap de apoio soma força de trabalho e mantém contato externo',async()=>{const {RATE,milestones,totalHours,totalBudget,contactUrl,supportKey,pixPayload,pixImage}=await import('../assets/support.mjs');assert.equal(RATE,180);assert.equal(totalHours,848);assert.equal(totalBudget,152640);assert.equal(new Set(milestones.map(m=>m.version)).size,8);assert.ok(milestones.every(m=>m.hours>0));assert.equal(new URL(contactUrl).protocol,'https:');assert.match(supportKey,/^[0-9a-f-]{36}$/);assert.equal(Boolean(pixPayload),Boolean(pixImage))});
