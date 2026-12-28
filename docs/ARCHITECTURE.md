@@ -13,3 +13,6 @@ Módulos assessment-content/engine/ui separados; banco versionado e chaves de ra
 ## V1.3A — identidade e painel
 Dashboard em assets/dashboard.mjs deriva métricas a partir do catálogo e do estado real por identidade; ignora IDs desconhecidos. Avaliações fornecem snapshot e callback de alteração em memória (não lê armazenamento de outra conta). Perfil usa dados do SDK, todos os textos escapados. Importação de visitante explícita, somente conclusões idempotentes; preserva a origem e não transfere provas. Sem API ou sincronização. Login inicializado sob demanda da configuração pública, erros de provedor tratados; não mescla identidades. Próximo passo: docs/AUTH.md e spike de armazenamento privado Google Sheets/Apps Script em docs/PERSISTENCE.md; fallback seguro se transporte/validação falharem. Plano integral em BACKLOG.md, CERTIFICATION.md e COMMUNITY.md.
 - Página estática contribuir.html; assets/support.mjs concentra referência horária, etapas e chave pública autorizada; support-ui.mjs somente renderiza e copia localmente, sem transação, analytics ou registro do doador.
+
+## V1.4
+Netlify publica somente dist com build allowlist e bundle Identity; Pages serve raiz com adaptador de contingência. API server-side isolada em netlify/functions, sem provisionamento de banco nesta release. Feedback, canonical/SEO e headers nativos. Ver [NETLIFY.md](NETLIFY.md).

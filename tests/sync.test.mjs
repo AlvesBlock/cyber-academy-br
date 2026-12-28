@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {mergeSnapshots,normalizeSnapshot,MAX_BYTES} from '../assets/sync-model.mjs';
+import {makeHandler} from '../netlify/functions/progress.mjs';
+import {exams} from '../assets/assessment-content.mjs';
+const snap=(lessons)=>({version:1,progress:{lessons},history:{}});
+test('merge monotônico, idempotente, catálogo válido',()=>{const a=snap(['cia','fake']),b=snap(['ethics','cia']);const m=mergeSnapshots(a,b);assert.deepEqual(m.progress.lessons,['cia','ethics']);assert.deepEqual(mergeSnapshots(m,m),m);assert.deepEqual(mergeSnapshots(b,a),m)});
+test('histórico recalculado, sem identidade nem rascunho',()=>{const e=exams[0],r={version:1,examId:e.id,completedAt:'2026-12-27T12:00:00Z',percentage:0,answers:Object.fromEntries(e.questions.map(q=>[q.id,q.answer]))};const m=normalizeSnapshot({...snap([]),history:{[e.id]:[r]},uid:'other',drafts:{x:1}});assert.equal(m.history[e.id][0].percentage,100);assert.equal(m.uid,undefined);assert.equal(m.drafts,undefined);assert.equal(mergeSnapshots(m,m).history[e.id].length,1)});
+const origin='https://cyber-academy-br.netlify.app';
+const req=(body,headers={})=>new Request(origin+'/api/progress',{method:'POST',headers:{origin,'content-type':'application/json',...headers},body:JSON.stringify(body)});
+test('API desativada e origem, autenticação, UID, limite, isolamento',async()=>{let uid='A';const data=new Map();const merge=async(id,x)=>{const m=mergeSnapshots(data.get(id),x);data.set(id,m);return m};const identity=async()=>uid?{id:uid}:null;const handler=makeHandler({enabled:()=>true,identity,merge});assert.equal((await makeHandler({enabled:()=>false,identity,merge})(req(snap([])))).status,503);assert.equal((await handler(req(snap([]),{origin:'https://other.test'}))).status,403);uid=null;assert.equal((await handler(req(snap([])))).status,401);uid='A';assert.equal((await handler(req({...snap([]),uid:'B'}))).status,400);assert.equal((await handler(req({...snap([]),big:'x'.repeat(MAX_BYTES)}))).status,413);assert.equal((await handler(req(snap(['cia'])))).status,200);uid='B';const b=await handler(req(snap(['ethics'])));assert.deepEqual((await b.json()).progress.lessons,['ethics']);assert.deepEqual(data.get('A').progress.lessons,['cia'])});

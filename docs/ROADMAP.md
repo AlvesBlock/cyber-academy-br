@@ -7,8 +7,8 @@ Backlog executável: [BACKLOG.md](BACKLOG.md). Arquitetura e limites: [ARCHITECT
 | 1.1 | 12 módulos, 33 aulas, 12 missões, 3 triagens SOC, harness | Entregue |
 | 1.2 | 3 diagnósticos, 60 questões, histórico local e correção | Entregue |
 | 1.3A | Minha evolução, identidade local, importação visitor consentida, erros de login | Implementação local; integração real pendente |
-| 1.3B | Ativar Firebase social, validar transporte/API Sheets privado | Depende do administrador |
-| 1.4 | Sincronização, gestão do aluno, privacidade, administração e E2E | Planejado |
+| 1.3B | Identidade local; estratégia Firebase/Sheets substituída por Netlify Native | Incorporado à V1.4 |
+| 1.4 | Netlify Native, backup, API de sincronização, feedback, SEO, segurança | Código implementado; Identity, banco e E2E pendentes |
 | 1.5 | Comunidade e colaboração | Planejado |
 | 2.0 | Currículo aprofundado, jogos específicos, laboratórios isolados e projetos | Planejado |
 | 2.1 | Certificação própria verificável, exames privados e prática | Planejado |

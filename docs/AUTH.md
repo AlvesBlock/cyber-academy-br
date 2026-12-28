@@ -18,3 +18,6 @@ Estado: SDK preparado; assets/config.mjs contém null enquanto não houver confi
 - Revisar suporte, privacidade, exclusão de conta e quotas. Sem ativação de produção até homologação.
 
 Fontes: https://firebase.google.com/docs/auth/web/google-signin ; https://firebase.google.com/docs/auth/web/github-auth ; https://firebase.google.com/docs/auth/faq-and-troubleshooting ; https://firebase.google.com/docs/auth/admin/verify-id-tokens .
+
+## V1.4 — decisão atual
+Netlify Identity é o provedor principal, SDK oficial 2.0.1, consulta de configurações e callback OAuth. Ativação manual e teste real em [NETLIFY.md](NETLIFY.md). Firebase permanece opcional na contingência. Prefixo de identidade netlify: evita colisão com UIDs históricos.

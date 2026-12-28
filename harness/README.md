@@ -20,3 +20,5 @@
 - Persistência: token verificado no servidor, nunca UID fornecido pelo cliente, planilha privada, testes de concorrência, idempotência, quotas, fórmulas, backup e revogação. Se integração não verificável, manter local sem indicar sincronização.
 - Certificação: gabarito formal privado, controle de acesso e correção server-side, critérios e evidências, emissão/revogação auditáveis; diagnóstico não certifica. Comunidade: moderação, consentimento e privacidade.
 - Sustentabilidade: testar somas e valores, manter apoio voluntário separado de serviços externos, não criar checkout Pages; confirmar recebedor/payload Pix antes de gerar QR. Nunca afirmar arrecadação sem evidência. Atualizar SUSTAINABILITY.md.
+
+- V1.4: npm ci, npm run build, npm run validate, npm test; verificar allowlist dist, modelo de sincronização, origem, UID server-side, limite e gate de créditos. Não ativar banco automaticamente; verificar deploy e Forms reais, OAuth manual.

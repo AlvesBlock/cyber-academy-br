@@ -9,3 +9,6 @@ Referências: https://docs.github.com/en/site-policy/github-terms/github-terms-f
 
 ## PIX estático de apoio
 Recebedor e cidade confirmados pelo mantenedor; payload em assets/pix.mjs (BR Code estático, sem campo de valor e com CRC16), configuração em assets/support.mjs. QR gerado localmente em assets/pix-apoio.svg com scripts/generate-pix-qr.py (ReportLab); copiar payload no portal. O nome e a cidade do BR Code não comprovam titularidade: o banco do pagador consulta a chave e exibe o titular. Validar leitura em aplicativo bancário sem completar pagamento. Testes estruturais não substituem homologação bancária. Regenerar QR e testar ao alterar chave ou recebedor. Referência técnica: https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf .
+
+## V1.4
+Não foi criada arrecadação ou prestação de contas fictícia. A estratégia Free evita provisionar banco sem aprovação de consumo. A página de apoio permanece gratuita; revisão de compatibilidade profissional/fiscal e prestação agregada continuam gates.

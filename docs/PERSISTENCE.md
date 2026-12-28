@@ -29,3 +29,6 @@ Envelope JSON versionado: operation, requestId, schemaVersion, payload. Operaç�
 6. Certificação exige banco/gabarito privados e serviço confiável; não confiar em resultado do cliente nem liberar credencial com dados migrados.
 
 Referências: https://firebase.google.com/docs/auth/admin/verify-id-tokens ; https://developers.google.com/apps-script/guides/web ; https://developers.google.com/apps-script/guides/services/quotas . Não há implantação de Apps Script nem planilha criada nesta etapa.
+
+## V1.4 — decisão atual
+O desenho Sheets anterior permanece como histórico. Netlify principal: backup local JSON validado, união monotônica, histórico diagnóstico recalculado; API POST /api/progress com getUser oficial e origem explícita, limite 64 KiB, no-store e transação por UID. DB não provisionado e API desativada. Rascunhos locais; administração e retenção/restore pendentes. [NETLIFY.md](NETLIFY.md).

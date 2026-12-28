@@ -2,8 +2,8 @@ import {staticPix} from './pix.mjs';
 export const RATE=180;
 // Horas estimadas de trabalho futuro, não carga horária do curso ou valores arrecadados.
 export const milestones=[
- {version:'1.3B',name:'Identidade e validação da API',hours:32,scope:'Firebase, login real, prova de viabilidade segura do Sheets/Apps Script'},
- {version:'1.4',name:'Persistência e gestão acadêmica',hours:64,scope:'Sincronização, painel administrativo, auditoria, privacidade e testes'},
+ {version:'1.3B',name:'Identidade e validação da API',hours:32,scope:'Ativação dos provedores Netlify Identity e homologação real'},
+ {version:'1.4',name:'Persistência e gestão acadêmica',hours:64,scope:'Homologação do banco opcional, gestão, auditoria, privacidade e testes pendentes'},
  {version:'1.5',name:'Comunidade e colaboração',hours:48,scope:'Fórum, moderação, portfólios e grupos de estudo'},
  {version:'2.0',name:'Formação profissional e laboratórios',hours:240,scope:'Aprofundamento de módulos, jogos, exercícios, labs e revisão técnica'},
  {version:'2.1',name:'Certificação verificável',hours:100,scope:'Banco privado de exames, avaliação prática, credenciais e verificação'},

@@ -16,3 +16,6 @@ Três provas diagnósticas com 20 questões cada, ordem embaralhada, rascunho lo
 Painel individual local com métricas reais, módulos, diagnóstico e histórico; importação voluntária de conclusões do visitante para conta autenticada; login social preparado com mensagens de erro. Não há sincronização ou Firebase ativo até configuração e homologação. Consulte [AUTH](docs/AUTH.md), [PERSISTENCE](docs/PERSISTENCE.md), [BACKLOG](docs/BACKLOG.md), [ROADMAP](docs/ROADMAP.md), [CERTIFICATION](docs/CERTIFICATION.md), [COMMUNITY](docs/COMMUNITY.md). Próximo gate: configurar provedores e validar API privada Sheets/Apps Script ou adapter alternativo seguro.
 
 Apoio voluntário: [contribuir.html](contribuir.html) e [SUSTAINABILITY.md](docs/SUSTAINABILITY.md), com estimativas de desenvolvimento, não vendas nem garantia de prazo.
+
+## V1.4 — Netlify Native
+Site principal: https://cyber-academy-br.netlify.app/; Pages é contingência. Build: npm ci, npm run build, npm run validate, npm test. Inclui backup/importação, Identity preparado, feedback, SEO e headers. A API de sincronização está desativada sem banco autorizado. Consulte [operação Netlify Free](docs/NETLIFY.md) e [lançamento](docs/LAUNCH.md).

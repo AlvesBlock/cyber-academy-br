@@ -1,9 +1,9 @@
 # Backlog diretor — Cyber Academy Brasil
-Estado em 27/12/2026: V1.2 em produção; V1.3A implementa fundação de identidade e painel local. Este backlog é a fonte de prioridades; o roadmap é a visão de releases. Dependências externas e critérios abaixo devem ser satisfeitos antes de anunciar cada entrega. A versão final significa maturidade operacional, não fim da manutenção.
+Estado em 27/12/2026: V1.4 Netlify Native implementada com gates externos pendentes (NETLIFY.md). Este backlog é a fonte de prioridades; o roadmap é a visão de releases. Dependências externas e critérios abaixo devem ser satisfeitos antes de anunciar cada entrega. A versão final significa maturidade operacional, não fim da manutenção.
 
 ## Princípios
 - Curso aberto, gratuito, PT-BR, sem login obrigatório para ler; conta necessária para experiências persistentes e credenciais.
-- GitHub Pages + Firebase Auth + Google Sheets privado via API validada inicialmente. Sem dados pessoais, tokens ou gabaritos de certificação no Git. Crescer para armazenamento adequado quando os limites forem observados.
+- Netlify principal + Netlify Identity; GitHub Pages contingência. PostgreSQL opcional, não provisionado nesta etapa; Sheets/Firebase são alternativas anteriores. Sem dados pessoais, tokens ou gabaritos de certificação no Git. Crescer para armazenamento adequado quando os limites forem observados.
 - Trilha de 360h como meta de esforço comprovável, não carga horária já ofertada; formação livre não equivale a pós-graduação credenciada.
 - Laboratórios locais/isolados e escopo autorizado; sem scanners contra terceiros, coleta de credenciais ou execução arbitrária. Dados sintéticos ou licenciados.
 - Prioridade P0: segurança/fundação; P1: formação/valor; P2: expansão. Cada item tem teste de aceite; dependências são IDs.
@@ -12,10 +12,10 @@ Estado em 27/12/2026: V1.2 em produção; V1.3A implementa fundação de identid
 |---|---|---|---|---|---|
 | I01 | 1.3A | P0 | Minha evolução: módulos, XP, SOC, histórico e competências reais por identidade; sem dados fictícios; teste de agregação e preservação | V1.2 | Implementado localmente |
 | I02 | 1.3A | P0 | Login preparado: estados, cancelamento, bloqueio de popup, colisão de conta e importação explícita de progresso de visitante; sem fusão de provas | V1.2 | Implementado; login real pendente |
-| I03 | 1.3B | P0 | Configurar Firebase Google/GitHub, domínio e sessão; testar ambos os provedores em mobile/desktop, refresh, logout, colisão e isolamento | I02, console do mantenedor | Bloqueado por configuração |
+| I03 | 1.3B | P0 | Configurar Firebase Google/GitHub, domínio e sessão; testar ambos os provedores em mobile/desktop, refresh, logout, colisão e isolamento | I02, console do mantenedor | Substituído por N02; ativação manual pendente |
 | D01 | 1.3B | P0 | Spike Sheets/Apps Script: planilha privada, autenticador server-side verificado, CORS/redirect, cotas, restrições de contas, concorrência e logs redigidos; negar token inválido, expirado, revogado e outro projeto; nenhum acesso cruzado | I03 | Planejado |
-| D02 | 1.4 | P0 | API de progresso versionada, união idempotente por ID, revisão e conflitos; teste em dois dispositivos e offline; não aceitar UID do cliente | D01 | Planejado |
-| D03 | 1.4 | P0 | Histórico e rascunhos diagnósticos sincronizados, verificação de esquema e limites; histórico local migrado com consentimento; provas continuam autodeclaradas | D02 | Planejado |
+| D02 | 1.4 | P0 | API de progresso versionada, união idempotente por ID, revisão e conflitos; teste em dois dispositivos e offline; não aceitar UID do cliente | N02 | Implementado localmente; banco desativado |
+| D03 | 1.4 | P0 | Histórico e rascunhos diagnósticos sincronizados, verificação de esquema e limites; histórico local migrado com consentimento; provas continuam autodeclaradas | D02 | Histórico implementado; rascunhos remotos pendentes |
 | D04 | 1.4 | P0 | Administração restrita, exportação/exclusão, retenção, backup e restauração ensaiada; autorização por servidor, trilha de auditoria e política de privacidade | D02 | Planejado |
 | Q01 | 1.4 | P0 | E2E mobile/desktop, teclado, leitor de tela, falhas de rede e regressões em CI; revisão de dependências e proteção de dados | I03 | Planejado |
 | C01 | 1.5 | P1 | GitHub Discussions com categorias, código de conduta, moderação e denúncias; integração por link, login GitHub separado quando necessário | I03 | Planejado |
@@ -45,3 +45,6 @@ Identidade → validação do transporte e armazenamento → sincronização →
 
 ## Sustentabilidade transversal
 SUP01 (V1.3A): página pública de apoio, etapas futuras precificadas como esforço estimado e link externo do mantenedor. Aceite: nenhum pagamento obrigatório, checkout, promessa comercial ou arrecadação fictícia; chave/QR confirmados; cálculo testado. SUP02 (V1.4): prestação de contas agregada, revisão fiscal e de compatibilidade profissional, política de apoio e privacidade antes de ampliar captação. SUP03 (V2.2): diretório de oportunidades sem transações e avaliação de hospedagem separada para eventual operação comercial. Ver SUSTAINABILITY.md.
+
+## V1.4 Netlify Native
+Veja [NETLIFY.md](NETLIFY.md) para N01–N07, dependências, critérios de homologação e operação Free. D04, Q01 E2E real e SUP02 continuam pendentes; não se declara integração remota homologada.

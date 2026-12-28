@@ -20,3 +20,7 @@ Portal aberto, quatro aulas, três alertas SOC, login opcional preparado.
 - Backlog até V4.0, desenho de persistência Sheets, certificação e comunidade, contratos e gates atualizados.
 - Página Apoiar: contribuição voluntária, estimativas por release e portfólio externo. Não há checkout nem dados fictícios de arrecadação.
 - QR Pix estático para apoio voluntário sem valor fixo, código copia e cola e testes de estrutura/CRC; leitura bancária ainda não homologada.
+
+## V1.4 — 27/12/2026
+- Build Netlify, Identity SDK com provedores dinâmicos, backup portátil, API de progresso desativada por padrão, feedback, SEO, headers, docs e gates.
+- Nenhum banco provisionado; homologação OAuth, feedback e persistência remota ainda dependem das configurações/testes descritos no manual.
