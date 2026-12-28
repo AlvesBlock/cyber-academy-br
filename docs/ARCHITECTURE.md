@@ -28,3 +28,6 @@ engagement.mjs define links canônicos, lookup de aula e agregação offline; sh
 
 ## V2.0.2 — AVA com rotas estáticas
 navigation.mjs normaliza rotas por hash, views e links internos; app.mjs ativa uma única área e mantém o histórico do navegador. search.mjs deriva seu índice dos catálogos existentes, sem requisição externa; glossary.mjs conecta termos e aulas. study-state.mjs mantém favoritos e histórico local; study-ui.mjs renderiza o painel, glossário e resultados escapados. Links antigos e IDs de conclusão preservados. Não há geração de páginas indexáveis individuais; o DOM das áreas é inicializado e as seções inativas ficam ocultas. Layout responsivo, menu com aria-expanded, landmarks e foco nas mudanças de área.
+
+## V2.0.3 — Prática formativa
+Separação de conteúdo, motor puro, interface, rotas e índice. `learning-depth`, `pedagogy-content`, `simulator-engine`, `pedagogy-ui`; simulações/projetos são estado efêmero e isolado, sem fetch, shell ou novos serviços. Entradas e dependências alteradas recebem versão para evitar cache obsoleto. Sem alterações no contrato de progresso, identidade ou sincronização.

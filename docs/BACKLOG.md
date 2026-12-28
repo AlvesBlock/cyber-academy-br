@@ -59,3 +59,7 @@ Veja [NETLIFY.md](NETLIFY.md) para N01–N07, dependências, critérios de homol
 ## V2.0.2 — concluído
 - Rotas da academia, busca global com filtro, menu responsivo, glossário vinculado, favoritos e histórico local, documentação e regressões.
 - Próximos: teste E2E automatizado em navegador no CI, auditoria WCAG, páginas de aulas indexáveis por buscadores, expansão curricular, preferências sincronizadas somente com consentimento.
+
+## V2.0.3 — concluído
+- Aprofundamentos e recuperação ativa das 69 aulas; 12 fluxos e 12 rubricas de projeto; 8 simuladores locais e 3 SOC avançados incluídos nesses oito. Busca integrada.
+- Pendente: validação pedagógica independente, projetos com revisão humana, E2E móvel completo, laboratórios executáveis isolados, persistência formativa com consentimento, avaliação formal de credencial e aferição de esforço.

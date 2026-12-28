@@ -31,3 +31,5 @@ V2.0.1: engagement.test.mjs valida links/IDs, badge desbloqueado, ausência de i
 
 V2.0.2: navigation.test.mjs verifica rotas legadas e profundas, catálogo completo de busca, normalização, tipo, rank, glossário e histórico/favoritos por identidade. Smoke: voltar/avançar, recarregar aula, pesquisar SOC, aplicar filtro, abrir resultado, favoritar, retomar no painel, hambúrguer, alternar entre contas, verificar cabeçalho e navegação com teclado. Nunca declarar auditoria WCAG ou SEO individual com base nesses testes.
 - Releases com alterações de HTML/JS/CSS: versionar entradas e dependências alteradas; validar no alias de produção com cache prévio, sem remover localStorage.
+
+V2.0.3: gate `pedagogy.test.mjs` verifica cobertura dos IDs, diagrama/rubrica de cada módulo, rede, IAM, HTTP, matriz de confusão, terminal fechado, SOC e busca. Smoke: abrir aula aprofundada, expandir resposta, mudar condição de rede, executar comandos fictícios permitidos e rejeitados, classificar caso SOC, alterar rubrica e confirmar XP anterior. Proibir execução ou requisições arbitrárias, testes contra terceiros, armazenamento de respostas e métricas não verificadas.

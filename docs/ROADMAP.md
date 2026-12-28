@@ -13,6 +13,7 @@ Backlog executável: [BACKLOG.md](BACKLOG.md). Arquitetura e limites: [ARCHITECT
 | 2.0 | 69 aulas, Cyber Lab, 12 simulados, 9 conquistas, biblioteca e casos reais | Implementado; laboratórios executáveis isolados e avaliação de projetos pendentes |
 | 2.0.1 | Avaliação de conteúdo, NPS, prioridades, compartilhamento e participação | Implementado; homologação dos envios e Discussions pendentes |
 | 2.0.2 | Navegação por áreas, busca, glossário e favoritos | Implementado; preferências locais |
+| 2.0.3 | Aprofundamento, diagramas, 8 simuladores, 12 projetos e SOC avançado | Implementado; prática formativa local |
 | 2.1 | Certificação própria verificável, exames privados e prática | Planejado |
 | 2.2 | Carreira, portfólio, oportunidades, PWA | Planejado |
 | 3.0 | Cyber Range, SOC virtual, competição, escala | Planejado |

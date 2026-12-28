@@ -1,7 +1,8 @@
-import {views,route,link} from './navigation.mjs';
+import {lessonDepth,renderProjects,renderSimulators} from './pedagogy-ui.mjs';
+import {views,route,link} from './navigation.mjs?v=2.0.3';
 import {readStudy,remember,toggleFavorite} from './study-state.mjs';
-import {renderShelf,relatedTerms,renderGlossary,renderSearch} from './study-ui.mjs';
-import {types} from './search.mjs';
+import {renderShelf,relatedTerms,renderGlossary,renderSearch} from './study-ui.mjs?v=2.0.3';
+import {types} from './search.mjs?v=2.0.3';
 import {findLesson,lessonFeedbackUrl} from './engagement.mjs';
 import {shareLesson} from './share-ui.mjs';
 import {initPractice,renderLibrary} from './practice-ui.mjs?v=2.0.2';
@@ -32,6 +33,7 @@ function lessonList(){const m=modules[moduleIndex];$('modulePicker').value=m.id;
 function showLesson(){lessonList();const m=modules[moduleIndex],l=m.lessons[selected],paragraphs=Array.isArray(l.text)?l.text:[l.text];$('lesson').innerHTML='<span class="eyebrow">AULA '+(selected+1)+' DE '+m.lessons.length+'</span><h3>'+E(l.title)+'</h3><div class="objective"><strong>Objetivo de aprendizagem</strong><p>'+E(l.objective)+'</p></div><div class="lesson-copy">'+paragraphs.map(p=>'<p>'+E(p)+'</p>').join('')+'</div><strong>Exemplo aplicado</strong><p>'+E(l.example)+'</p><form id="quizForm"><fieldset class="quiz"><legend>'+E(l.question)+'</legend>'+l.options.map((x,i)=>'<label><input type="radio" name="answer" value="'+i+'" required> '+E(x)+'</label>').join('')+'<button class="primary" type="submit">Verificar resposta</button><p class="feedback" id="feedback" role="status"></p></fieldset></form><details class="sources"><summary>Referências e aprofundamento</summary><ul>'+m.sources.map(([name,url])=>'<li><a href="'+E(url)+'" target="_blank" rel="noopener noreferrer">'+E(name)+' ↗</a></li>').join('')+'</ul></details><div class="actions">'+(selected>0?'<button class="secondary" id="previous">← Anterior</button>':'')+(selected<m.lessons.length-1?'<button class="secondary" id="next">Próxima aula →</button>':'<button class="primary" id="moduleGame">Missão do módulo →</button>')+'</div><div class="objective"><strong>Projeto de consolidação</strong><p>'+E(m.project)+'</p></div><div class="lesson-engage"><h4>Ajude a melhorar esta aula</h4><div class="actions"><a class="primary" href="'+E(lessonFeedbackUrl(l.id))+'">Avaliar aula ★</a><a class="secondary" href="'+E(lessonFeedbackUrl(l.id,'reportar'))+'">Reportar ou sugerir</a><button type="button" class="secondary" data-share-lesson>Compartilhar aula</button><a data-linkedin-lesson class="secondary" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div><label class="share-link">Link direto da aula<input data-lesson-link readonly></label><p role="status" data-share-status></p></div>';
  const tools=document.createElement('div');tools.className='lesson-tools';tools.innerHTML='<button class="secondary" data-favorite type="button" aria-pressed="'+study.favorites.includes(l.id)+'">'+(study.favorites.includes(l.id)?'★ Remover favorito':'☆ Favoritar aula')+'</button><div class="term-links">'+relatedTerms(m)+'</div>';$('lesson').querySelector('h3').after(tools);
  tools.querySelector('[data-favorite]').onclick=e=>{saveStudy(toggleFavorite(study,l.id));e.currentTarget.setAttribute('aria-pressed',String(study.favorites.includes(l.id)));e.currentTarget.textContent=study.favorites.includes(l.id)?'★ Remover favorito':'☆ Favoritar aula'};
+ $('quizForm').insertAdjacentHTML('beforebegin',lessonDepth(l.id,m.id));
  shareLesson($('lesson'),l);
  $('quizForm').onsubmit=e=>{e.preventDefault();const v=new FormData(e.currentTarget).get('answer');if(v===null)return;if(Number(v)===l.answer){save('lessons',l.id);lessonList();$('feedback').textContent='Correto! '+l.explanation;}else $('feedback').textContent='Ainda não. Revise o conceito e tente novamente.'};
  if($('next'))$('next').onclick=()=>{go('aulas',m.lessons[selected+1].id)};if($('previous'))$('previous').onclick=()=>{go('aulas',m.lessons[selected-1].id)};if($('moduleGame'))$('moduleGame').onclick=()=>{go('games',m.id)}}
@@ -83,6 +85,8 @@ function handleRoute(initial=false){
  if(r.view==='lab'&&r.detail){alertIndex=alerts.findIndex(a=>a.id===r.detail);showAlert()}
  if(r.view==='biblioteca'&&r.detail)target=library.select(r.detail);
  if(r.view==='glossario'){if(r.detail)$('glossaryQuery').value='';renderGlossary($('glossaryApp'),$('glossaryQuery').value);if(r.detail)target=$('term-'+r.detail)}
+ if(r.view==='simuladores')renderSimulators($('simulatorApp'),r.detail);
+ if(r.view==='projetos')renderProjects($('projectsApp'),r.detail);
  if(r.view==='pesquisa'){$('globalQuery').value=r.detail;searchView()}
  closeNav();
  if(!initial){window.scrollTo({top:0,behavior:'instant'});$('main').focus({preventScroll:true})}
@@ -91,4 +95,4 @@ function handleRoute(initial=false){
 $('search').oninput=showTracks;showTracks();showLesson();showGame();showAlert();updateStats();authUI();
 document.querySelector('.skip').onclick=e=>{e.preventDefault();$('main').focus();$('main').scrollIntoView()};
 window.addEventListener('hashchange',()=>handleRoute());handleRoute(true);
-connectAuth(next=>{const nextKey='cyberacademy:v1:'+(next?'account:'+next.uid:'visitor');user=next;if(nextKey!==key){identityEpoch++;$('syncStatus').textContent='';key=nextKey;study=readStudy(storage,key);progress=loadProgress(storage,key);assessment.setIdentity(key);practice.reset();gameState=startGame();updateStats();showTracks();showLesson();showGame();showAlert();if(activeView==='aulas'){saveStudy(remember(study,modules[moduleIndex].lessons[selected].id))}}authUI()}).then(client=>{auth=client;authStatus=client?'ready':'unconfigured';authUI()}).catch(()=>{authStatus='unavailable';authUI('Serviço de autenticação indisponível. Você pode estudar como visitante.')});
+connectAuth(next=>{const nextKey='cyberacademy:v1:'+(next?'account:'+next.uid:'visitor');user=next;if(nextKey!==key){identityEpoch++;$('syncStatus').textContent='';key=nextKey;study=readStudy(storage,key);progress=loadProgress(storage,key);assessment.setIdentity(key);practice.reset();gameState=startGame();updateStats();showTracks();showLesson();showGame();showAlert();if(activeView==='simuladores'||activeView==='projetos')handleRoute(true);if(activeView==='aulas'){saveStudy(remember(study,modules[moduleIndex].lessons[selected].id))}}authUI()}).then(client=>{auth=client;authStatus=client?'ready':'unconfigured';authUI()}).catch(()=>{authStatus='unavailable';authUI('Serviço de autenticação indisponível. Você pode estudar como visitante.')});

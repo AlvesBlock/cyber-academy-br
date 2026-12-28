@@ -31,3 +31,6 @@ Avaliação de aula, dificuldade, relato contextual, pesquisa NPS/satisfação, 
 
 ## V2.0.2
 Navegação por áreas, pesquisa global, glossário, favoritos e histórico de aulas. Veja [especificação](docs/SPEC_V2.0.2.md).
+
+## V2.0.3
+Aprofundamentos nas 69 aulas, 69 desafios discursivos, 12 diagramas e projetos, 8 simuladores educativos (incluindo terminal virtual e três investigações SOC). [Especificação](docs/SPEC_V2.0.3.md).

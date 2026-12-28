@@ -42,3 +42,6 @@ Minha evolução mostra conclusões reais e diagnóstico da última prova por co
 
 ## V2.0
 69 aulas autorais e prática integrada em todos os módulos. Consulte [SPEC_V2.0](SPEC_V2.0.md) e [LABS](LABS.md). As 60 questões dos simulados reutilizam perguntas das aulas para recuperação ativa, não substituem o diagnóstico. Aprofundamento, projetos revisados e aferição das horas continuam necessários.
+
+## V2.0.3 — aprofundamento
+Para cada uma das 69 aulas, teoria aplicada original, exercício discursivo e resposta de referência. Doze diagramas ilustram relações e etapas dos módulos (não substituem laboratórios). Cada projeto possui quatro critérios observáveis com autoavaliação local; não constitui avaliação formal. Oito simuladores permitem experimentação e feedback determinístico, com três investigações SOC. Consulte SPEC_V2.0.3.md. Referências revisitadas: [CSF 2.0](https://www.nist.gov/cyberframework), [SP 800-61r3](https://csrc.nist.gov/pubs/sp/800/61/r3/final), [OWASP API Security](https://api-security.owasp.org/), [SSDF SP 800-218](https://csrc.nist.gov/pubs/sp/800/218/final). Não há novas horas certificadas.

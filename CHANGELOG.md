@@ -1,5 +1,10 @@
 # Changelog
 
+## V2.0.3 — 2026-12-28
+- Teoria aplicada, exercícios discursivos e respostas comentadas em 69 aulas.
+- 12 diagramas, 12 projetos com rubricas, oito simuladores, três SOC avançados.
+- Busca ampliada, regressões e docs atualizados; progresso, XP e avaliação anteriores preservados.
+
 ## V2.0.2 — 2026-12-28
 - Navegação independente, menu responsivo, busca global, glossário, favoritos e histórico local.
 - Preservação de progresso, URLs de aula e autenticação.

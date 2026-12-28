@@ -1,7 +1,7 @@
 import {findLesson} from './engagement.mjs';
 import {glossary} from './glossary.mjs';
-import {search,types,normalize} from './search.mjs';
-import {link} from './navigation.mjs';
+import {search,types,normalize} from './search.mjs?v=2.0.3';
+import {link} from './navigation.mjs?v=2.0.3';
 const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function renderShelf(root,s){
  const entries=ids=>ids.map(id=>{const f=findLesson(id);return f?'<li><a href="'+link('aulas',id)+'">'+E(f.lesson.title)+' <small>'+E(f.module.id.toUpperCase())+'</small></a></li>':''}).join('');
