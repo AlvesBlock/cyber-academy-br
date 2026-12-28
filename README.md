@@ -28,3 +28,6 @@ Login Google/GitHub confirmado pelo mantenedor. [Comunidade](https://cyber-acade
 
 ## V2.0.1 — participação e engajamento
 Avaliação de aula, dificuldade, relato contextual, pesquisa NPS/satisfação, consulta de prioridades, compartilhamento de aulas e badges (cartões PNG locais), [apresentação da formação](https://cyber-academy-br.netlify.app/sobre.html), dúvidas por módulo via formulário privado e template de Issue público. Relatório agregado offline de exportações revisadas; sem rastreador, banco ou identidade no feedback. Ver [SPEC_V2.0.1](docs/SPEC_V2.0.1.md).
+
+## V2.0.2
+Navegação por áreas, pesquisa global, glossário, favoritos e histórico de aulas. Veja [especificação](docs/SPEC_V2.0.2.md).

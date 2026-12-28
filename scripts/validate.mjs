@@ -22,3 +22,11 @@ console.log('Gate avaliativo: 3 níveis, 60 questões, 5 competências equilibra
 assert.ok(html.includes('id="dashboardApp"')&&html.includes('href="#evolucao"'));
 for(const p of ['BACKLOG','AUTH','PERSISTENCE','CERTIFICATION','COMMUNITY'])assert.ok(fs.readFileSync(new URL('../docs/'+p+'.md',import.meta.url),'utf8').length>500);
 console.log('Gate V1.3: dashboard, navegação e contratos de evolução presentes.');
+const {views,route}=await import('../assets/navigation.mjs');
+const {searchIndex}=await import('../assets/search.mjs');
+const {glossary}=await import('../assets/glossary.mjs');
+for(const v of Object.keys(views))assert.ok(html.includes('data-view="'+v+'"'),v);
+unique(searchIndex.map(i=>i.type+':'+i.id));
+for(const t of glossary)assert.ok(lessons.some(l=>l.id===t.lesson),t.id);
+assert.equal(route('#aulas','?aula=cia').detail,'cia');
+console.log('Gate V2.0.2: '+Object.keys(views).length+' áreas, '+searchIndex.length+' itens pesquisáveis, '+glossary.length+' termos e links legados.');

@@ -25,3 +25,6 @@ deep-content.mjs expande IDs sem remover aulas existentes. practice-content.mjs 
 
 ## V2.0.1
 engagement.mjs define links canônicos, lookup de aula e agregação offline; share-ui.mjs usa navigator.share/clipboard e Canvas local sem dados pessoais. feedback.html contém os formulários estáticos detectados no deploy; feedback.mjs popula os campos por catálogo e verifica origem oficial. Não há API de telemetria, dado de identificação acadêmica no formulário ou publicação automática. Sobre.html é estático e entra no build e sitemap.
+
+## V2.0.2 — AVA com rotas estáticas
+navigation.mjs normaliza rotas por hash, views e links internos; app.mjs ativa uma única área e mantém o histórico do navegador. search.mjs deriva seu índice dos catálogos existentes, sem requisição externa; glossary.mjs conecta termos e aulas. study-state.mjs mantém favoritos e histórico local; study-ui.mjs renderiza o painel, glossário e resultados escapados. Links antigos e IDs de conclusão preservados. Não há geração de páginas indexáveis individuais; o DOM das áreas é inicializado e as seções inativas ficam ocultas. Layout responsivo, menu com aria-expanded, landmarks e foco nas mudanças de área.

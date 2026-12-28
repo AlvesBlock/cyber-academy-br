@@ -1,5 +1,5 @@
 # Backlog diretor — Cyber Academy Brasil
-Estado em 28/12/2026: V2.0 aprendizagem ativa implementada; login Google/GitHub confirmado pelo mantenedor; banco e moderação/fórum externos ainda com gates pendentes. Este backlog é a fonte de prioridades; o roadmap é a visão de releases. Dependências externas e critérios abaixo devem ser satisfeitos antes de anunciar cada entrega. A versão final significa maturidade operacional, não fim da manutenção.
+Estado em 28/12/2026: V2.0.2 — aprendizagem ativa e navegação por áreas implementadas; login Google/GitHub confirmado pelo mantenedor; banco e moderação/fórum externos ainda com gates pendentes. Este backlog é a fonte de prioridades; o roadmap é a visão de releases. Dependências externas e critérios abaixo devem ser satisfeitos antes de anunciar cada entrega. A versão final significa maturidade operacional, não fim da manutenção.
 
 ## Princípios
 - Curso aberto, gratuito, PT-BR, sem login obrigatório para ler; conta necessária para experiências persistentes e credenciais.
@@ -55,3 +55,7 @@ Veja [NETLIFY.md](NETLIFY.md) para N01–N07, dependências, critérios de homol
 - ENG01: avaliação por aula, satisfação, NPS, dificuldade e feedback contextual, implementados; validar captura em produção.
 - ENG02: consulta de prioridades, dúvidas privadas por módulo, template público Issues, compartilhamento de aulas e cartões de conquista; implementados. Discussions/categorias/moderação ainda dependem de configuração administrativa.
 - ENG03: apresentação da formação e relatório agregado offline de exportações revisadas; implementados. Sem estimativas de adesão, tráfego individual ou retenção; validar métricas reais após coleta consentida.
+
+## V2.0.2 — concluído
+- Rotas da academia, busca global com filtro, menu responsivo, glossário vinculado, favoritos e histórico local, documentação e regressões.
+- Próximos: teste E2E automatizado em navegador no CI, auditoria WCAG, páginas de aulas indexáveis por buscadores, expansão curricular, preferências sincronizadas somente com consentimento.

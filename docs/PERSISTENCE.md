@@ -35,3 +35,6 @@ O desenho Sheets anterior permanece como histórico. Netlify principal: backup l
 
 ## V2.0
 Campos labs e quizzes (IDs m01–m12) acrescentados ao progresso local e ao backup v1, validados pelo catálogo. Arquivos antigos migram sem perder XP ou histórico. Importação voluntária também inclui conclusões novas; respostas e rascunhos dos casos e simulados não são persistidos. Medalhas e percentual são derivados, não dados de autoridade. Banco permanece desativado.
+
+## V2.0.2 — Preferências de navegação
+A chave por identidade `cyberacademy:v1:visitor:study:v1` ou `cyberacademy:v1:account:UID:study:v1` guarda favoritos e até 20 aulas recentes, validados contra o catálogo. Não há importação automática entre contas, telemetria, backup ou sincronização desses dados; o progresso e as provas mantêm seus contratos anteriores.

@@ -28,3 +28,5 @@
 V2.0: gate practice.test.mjs cobre catálogo, rubrica, respostas incompletas, XP idempotente, cobertura, conquistas e migração. Ver docs/SPEC_V2.0.md e docs/LABS.md. E2E deve verificar filtro, correção, reload, navegação, mobile e isolamento sem enviar dados externos.
 
 V2.0.1: engagement.test.mjs valida links/IDs, badge desbloqueado, ausência de identidade, agregações/NPS, CSV e contrato dos formulários estáticos. Validar em produção a aula compartilhada, estrelas, NPS 0, fallback, captura Netlify e ausência de dados acadêmicos; não anunciar envio ou notificação sem evidência.
+
+V2.0.2: navigation.test.mjs verifica rotas legadas e profundas, catálogo completo de busca, normalização, tipo, rank, glossário e histórico/favoritos por identidade. Smoke: voltar/avançar, recarregar aula, pesquisar SOC, aplicar filtro, abrir resultado, favoritar, retomar no painel, hambúrguer, alternar entre contas, verificar cabeçalho e navegação com teclado. Nunca declarar auditoria WCAG ou SEO individual com base nesses testes.

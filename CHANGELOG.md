@@ -1,4 +1,9 @@
 # Changelog
+
+## V2.0.2 — 2026-12-28
+- Navegação independente, menu responsivo, busca global, glossário, favoritos e histórico local.
+- Preservação de progresso, URLs de aula e autenticação.
+- Testes e documentação da arquitetura de informação.
 ## 1.2
 - Aba Avaliações: três provas gerais de 20 questões, 5 competências, nota e gabarito comentado.
 - Rascunho, histórico local por identidade, recomendações e navegação mobile.
