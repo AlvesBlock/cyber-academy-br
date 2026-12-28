@@ -10,7 +10,7 @@ export function normalizeSnapshot(raw){
   clean.history[e.id]=source.filter(r=>r&&typeof r.completedAt==='string'&&r.completedAt.length<=30&&Number.isFinite(Date.parse(r.completedAt))).map(r=>({version:r.version,examId:r.examId,completedAt:new Date(r.completedAt).toISOString(),answers:Object.fromEntries(e.questions.map(q=>[q.id,r.answers?.[q.id]]))}));
  }
  const corrected=loadAssessments({getItem:()=>JSON.stringify(clean)},'history');
- const p={};for(const k of ['lessons','games','alerts'])p[k]=Array.isArray(raw?.progress?.[k])?raw.progress[k].filter(x=>typeof x==='string').slice(0,1000):[];
+ const p={};for(const k of ['lessons','games','alerts','labs','quizzes'])p[k]=Array.isArray(raw?.progress?.[k])?raw.progress[k].filter(x=>typeof x==='string').slice(0,1000):[];
  return {version:1,progress:mergeProgress({},p),history:corrected.history};
 }
 export function mergeSnapshots(a,b){

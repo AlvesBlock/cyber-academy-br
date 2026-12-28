@@ -10,7 +10,7 @@ Backlog executável: [BACKLOG.md](BACKLOG.md). Arquitetura e limites: [ARCHITECT
 | 1.3B | Identidade local; estratégia Firebase/Sheets substituída por Netlify Native | Incorporado à V1.4 |
 | 1.4 | Netlify Native, backup, API de sincronização, feedback, SEO, segurança | Identity Google/GitHub confirmados pelo mantenedor; banco e E2E completos pendentes |
 | 1.5 | Comunidade, grupos propostos, projetos, portfólio local e oportunidades moderadas | Portal implementado; fórum, revisão e grupos reais pendentes |
-| 2.0 | Currículo aprofundado, jogos específicos, laboratórios isolados e projetos | Planejado |
+| 2.0 | 69 aulas, Cyber Lab, 12 simulados, 9 conquistas, biblioteca e casos reais | Implementado; laboratórios executáveis isolados e avaliação de projetos pendentes |
 | 2.1 | Certificação própria verificável, exames privados e prática | Planejado |
 | 2.2 | Carreira, portfólio, oportunidades, PWA | Planejado |
 | 3.0 | Cyber Range, SOC virtual, competição, escala | Planejado |

@@ -19,3 +19,6 @@ Netlify publica somente dist com build allowlist e bundle Identity; Pages serve 
 
 ## V1.5
 Hub estático de colaboração, catálogo e portfólio gerado em memória; Forms recebe propostas privadas, moderação manual e publicação editorial somente com consentimento. Fórum por link externo, ativação administrativa pendente. Não há novos serviços ou persistência centralizada.
+
+## V2.0
+deep-content.mjs expande IDs sem remover aulas existentes. practice-content.mjs define dados sintéticos e referências; practice.mjs encapsula avaliação, cobertura e conquistas; practice-ui.mjs integra catálogo, correção e filtro local. Nenhum comando, API externa ou dependência nova. Dashboard, backup e snapshot aceitam labs/quizzes aditivamente; não representam certificação.

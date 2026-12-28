@@ -28,3 +28,8 @@ Portal aberto, quatro aulas, três alertas SOC, login opcional preparado.
 ## V1.5 — 27/12/2026
 - Login social Google/GitHub confirmado pelo mantenedor. Portal de comunidade, cinco grupos propostos, seis projetos, filtros, portfólio exportável, mural editorial e formulário moderado de colaboração/denúncia.
 - Governança, código de conduta, contribuição e issue template. Sem banco novo; Discussions, envios reais e administração centralizada ainda têm gates.
+
+## V2.0 — 28/12/2026
+- 36 novas aulas autorais, Cyber Lab com 12 investigações, 12 simulados de revisão, biblioteca externa filtrável e quatro casos documentados.
+- Cobertura real de 108 atividades, nove conquistas, barras por módulo, próximo passo e XP aditivo/idempotente.
+- Backup v1 compatível; isolamento por identidade, autenticação e comunidade preservadas; nenhuma infraestrutura paga ativada.

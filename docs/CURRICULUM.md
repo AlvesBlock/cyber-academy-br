@@ -3,18 +3,18 @@ Formação livre, independente e não credenciada. O objetivo é construir profu
 
 | Módulo | Tema | Meta de esforço | Entrega atual |
 |---|---|---:|---|
-| M01 | Fundamentos de cibersegurança | 30h | 11 aulas, quiz, missão, projeto proposto |
-| M02 | Redes e sistemas operacionais | 30h | 2 aulas, quiz, missão, projeto proposto |
-| M03 | Identidade, criptografia e Zero Trust | 30h | 2 aulas, quiz, missão, projeto proposto |
-| M04 | Web Security e APIs | 30h | 2 aulas, quiz, missão, projeto proposto |
-| M05 | Vulnerabilidades e pentest ético | 30h | 2 aulas, quiz, missão, projeto proposto |
-| M06 | SOC, SIEM e detecção | 30h | 2 aulas, quiz, missão, SOC simulado, projeto proposto |
-| M07 | Threat Intelligence e Purple Team | 30h | 2 aulas, quiz, missão, projeto proposto |
-| M08 | DFIR e resposta | 30h | 2 aulas, quiz, missão, projeto proposto |
-| M09 | AppSec e DevSecOps | 30h | 2 aulas, quiz, missão, projeto proposto |
-| M10 | Cloud e containers | 30h | 2 aulas, quiz, missão, projeto proposto |
-| M11 | Proteção cibernética assistida por IA | 30h | 2 aulas, quiz, missão, projeto proposto |
-| M12 | GRC, LGPD e projeto integrador | 30h | 2 aulas, quiz, missão, projeto proposto |
+| M01 | Fundamentos de cibersegurança | 30h | 14 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M02 | Redes e sistemas operacionais | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M03 | Identidade, criptografia e Zero Trust | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M04 | Web Security e APIs | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M05 | Vulnerabilidades e pentest ético | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M06 | SOC, SIEM e detecção | 30h | 5 aulas, quizzes, missão, caso, simulado, SOC, projeto proposto |
+| M07 | Threat Intelligence e Purple Team | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M08 | DFIR e resposta | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M09 | AppSec e DevSecOps | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M10 | Cloud e containers | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M11 | Proteção cibernética assistida por IA | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
+| M12 | GRC, LGPD e projeto integrador | 30h | 5 aulas, quizzes, missão, caso, simulado, projeto proposto |
 
 ## Modelo pedagógico
 Conceito → exemplo → recuperação ativa (quiz) → decisão em cenário fictício → projeto → revisão. M01 não exige pré-requisitos; M02–M05 requerem fundamentos; M06–M10 pressupõem redes, identidade e riscos; M11 integra IA e segurança; M12 sintetiza a trajetória. Sem bloqueio de conteúdo. Os módulos seguintes precisam de expansão substancial, avaliação de projetos e laboratórios reais isolados antes de atingir a meta de profundidade.
@@ -39,3 +39,6 @@ Três provas de 20 questões com dificuldade progressiva, cinco competências e 
 
 ## Evolução V1.3–4.0
 Minha evolução mostra conclusões reais e diagnóstico da última prova por competência (não equivale a domínio profissional). Meta de 360h a aferir por atividades, laboratórios e projetos, com rubricas e revisão técnica. Aprofundamento M02–M12 em BACKLOG.md E01–E07; certificação própria em CERTIFICATION.md. Nenhuma hora nova é declarada pela feature de identidade.
+
+## V2.0
+69 aulas autorais e prática integrada em todos os módulos. Consulte [SPEC_V2.0](SPEC_V2.0.md) e [LABS](LABS.md). As 60 questões dos simulados reutilizam perguntas das aulas para recuperação ativa, não substituem o diagnóstico. Aprofundamento, projetos revisados e aferição das horas continuam necessários.

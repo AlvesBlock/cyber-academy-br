@@ -1,5 +1,5 @@
 # Backlog diretor — Cyber Academy Brasil
-Estado em 27/12/2026: V1.5 comunidade inicial implementada; login Google/GitHub confirmado pelo mantenedor; banco e moderação/fórum externos ainda com gates pendentes. Este backlog é a fonte de prioridades; o roadmap é a visão de releases. Dependências externas e critérios abaixo devem ser satisfeitos antes de anunciar cada entrega. A versão final significa maturidade operacional, não fim da manutenção.
+Estado em 28/12/2026: V2.0 aprendizagem ativa implementada; login Google/GitHub confirmado pelo mantenedor; banco e moderação/fórum externos ainda com gates pendentes. Este backlog é a fonte de prioridades; o roadmap é a visão de releases. Dependências externas e critérios abaixo devem ser satisfeitos antes de anunciar cada entrega. A versão final significa maturidade operacional, não fim da manutenção.
 
 ## Princípios
 - Curso aberto, gratuito, PT-BR, sem login obrigatório para ler; conta necessária para experiências persistentes e credenciais.
@@ -20,14 +20,14 @@ Estado em 27/12/2026: V1.5 comunidade inicial implementada; login Google/GitHub 
 | Q01 | 1.4 | P0 | E2E mobile/desktop, teclado, leitor de tela, falhas de rede e regressões em CI; revisão de dependências e proteção de dados | I03 | Planejado |
 | C01 | 1.5 | P1 | GitHub Discussions com categorias, código de conduta, moderação e denúncias; integração por link, login GitHub separado quando necessário | I03 | Portal/regras implementados; ativação Discussions e categorias pendentes |
 | C02 | 1.5 | P1 | Perfil público opt-in, portfólio autorizado, grupos e projetos colaborativos; remoção/denúncias e proteção de dados | D04,C01 | Grupos propostos, portfólio privado, propostas e denúncias implementados; perfil público centralizado e operação pendentes |
-| E01 | 2.0 | P1 | Aprofundar M02: redes e sistemas, arquitetura, diagnóstico em dados sintéticos, exercícios e laboratório isolado com rubrica | V1.2 | Planejado |
-| E02 | 2.0 | P1 | M03: identidade, criptografia, Zero Trust; exercícios e configuração de ambiente de teste | E01 | Planejado |
-| E03 | 2.0 | P1 | M04–M05: Web/API, vulnerabilidades, análise, evidências, remediação e reteste; labs Juice Shop/crAPI locais autorizados; revisão de licença | E02 | Planejado |
-| E04 | 2.0 | P1 | M06–M08: SOC/SIEM, CTI, DFIR e resposta; logs sintéticos, investigação, consultas defensivas, relatórios e rubricas | E01 | Planejado |
-| E05 | 2.0 | P1 | M09–M10: AppSec, DevSecOps, cloud/containers; pipelines de teste, controles e revisão de configuração | E03 | Planejado |
-| E06 | 2.0 | P1 | M11–M12: IA segura, GRC, LGPD, projeto integrador; avaliação de riscos, dados, qualidade e defesa oral | E04,E05 | Planejado |
-| E07 | 2.0 | P1 | M01–M12: jogos específicos, banco de exercícios, revisão espaçada, acessibilidade, bibliografia e aferição do esforço real; revisão técnica independente | E01–E06 | Planejado |
-| L01 | 2.0 | P0 | Catálogo de labs: licenças, instruções de instalação segura, isolamento, reset, limites e checklist de evidências; testar ambiente limpo sem alvos externos | E03,E04 | Planejado |
+| E01 | 2.0 | P1 | Aprofundar M02: redes e sistemas, arquitetura, diagnóstico em dados sintéticos, exercícios e laboratório isolado com rubrica | V1.2 | Aulas, caso e simulado implementados; ambiente real pendente |
+| E02 | 2.0 | P1 | M03: identidade, criptografia, Zero Trust; exercícios e configuração de ambiente de teste | E01 | Aulas, caso e simulado implementados; configuração real pendente |
+| E03 | 2.0 | P1 | M04–M05: Web/API, vulnerabilidades, análise, evidências, remediação e reteste; labs Juice Shop/crAPI locais autorizados; revisão de licença | E02 | Aulas, casos, simulados e links oficiais; instalação isolada e revisão de licença pendentes |
+| E04 | 2.0 | P1 | M06–M08: SOC/SIEM, CTI, DFIR e resposta; logs sintéticos, investigação, consultas defensivas, relatórios e rubricas | E01 | Aulas, casos e simulados; SOC sintético existente; consultas e relatórios avançados pendentes |
+| E05 | 2.0 | P1 | M09–M10: AppSec, DevSecOps, cloud/containers; pipelines de teste, controles e revisão de configuração | E03 | Aulas, casos e simulados; pipelines e revisão em ambiente real pendentes |
+| E06 | 2.0 | P1 | M11–M12: IA segura, GRC, LGPD, projeto integrador; avaliação de riscos, dados, qualidade e defesa oral | E04,E05 | Aulas, casos e simulados; avaliação do projeto e defesa oral pendentes |
+| E07 | 2.0 | P1 | M01–M12: jogos específicos, banco de exercícios, revisão espaçada, acessibilidade, bibliografia e aferição do esforço real; revisão técnica independente | E01–E06 | 69 aulas, 12 missões, 12 casos, 12 simulados, progressão e 9 conquistas; revisão espaçada e independente pendentes |
+| L01 | 2.0 | P0 | Catálogo de labs: licenças, instruções de instalação segura, isolamento, reset, limites e checklist de evidências; testar ambiente limpo sem alvos externos | E03,E04 | Catálogo curado e checklist; instalação e teste de ambiente real pendentes |
 | K01 | 2.1 | P0 | Política de certificação, identidade proporcional, critérios públicos, banco privado revisto/calibrado, correção e tentativas server-side; prova diagnóstica não certifica | D04,E07 | Planejado |
 | K02 | 2.1 | P1 | Provas práticas e projetos avaliados por rubrica, revisão humana e recurso; evidência segura e rastreabilidade | K01,L01 | Planejado |
 | K03 | 2.1 | P1 | Certificado de conclusão e de competência separados; código aleatório, PDF, QR, consulta pública mínima opt-in, emissão idempotente e revogação; Open Badges 3.0 após teste interoperável | K01,K02 | Planejado |

@@ -22,3 +22,6 @@ Site principal: https://cyber-academy-br.netlify.app/; Pages é contingência. B
 
 ## V1.5 — comunidade e colaboração
 Login Google/GitHub confirmado pelo mantenedor. [Comunidade](https://cyber-academy-br.netlify.app/comunidade.html): grupos propostos, projetos, portfólio de aprendizagem exportável, propostas privadas e oportunidades revisadas. [Contribua](CONTRIBUTING.md), consulte [código de conduta](CODE_OF_CONDUCT.md) e [operação de comunidade](docs/COMMUNITY.md). GitHub Discussions requer ativação; não há banco novo ou perfil público automático.
+
+## V2.0 — aprendizagem ativa
+69 aulas, 12 missões de orçamento, 12 casos investigativos sintéticos e 12 simulados de cinco questões, SOC com três alertas, diagnóstico em três níveis, cobertura de 108 atividades e nove conquistas. Biblioteca curada de 16 referências e quatro casos documentados. A plataforma continua aberta, com progresso local, login social opcional e backup. Não há infraestrutura vulnerável hospedada, certificação ou promessa de 360h já entregues. Consulte [especificação](docs/SPEC_V2.0.md) e [laboratórios](docs/LABS.md).
