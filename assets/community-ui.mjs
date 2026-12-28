@@ -1,7 +1,9 @@
+import {modules} from './content.mjs';
 import {categories,projects,groups,opportunities,filterProjects,resolveActivity,publicationAllowed,portfolioText} from './community.mjs';
 const $=id=>document.getElementById(id);
 const official=location.hostname==='cyber-academy-br.netlify.app';
 const form=$('communityForm'), type=$('submissionType'), consent=$('publicConsent');
+for(const m of modules){const o=document.createElement('option');o.value=m.id;o.textContent=m.id.toUpperCase()+' · '+m.title;$('communityModule').append(o);}
 form.hidden=!official;$('communityFallback').hidden=official;
 const node=(tag,content,cls)=>{const n=document.createElement(tag);n.textContent=content;if(cls)n.className=cls;return n};
 function selectActivity(typeValue,title=''){

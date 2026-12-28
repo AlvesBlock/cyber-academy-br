@@ -21,7 +21,7 @@ export const groups = Object.freeze([
 ]);
 // Somente itens revisados editorialmente entram neste array. Nenhum anúncio fictício.
 export const opportunities = Object.freeze([]);
-export const submissionTypes = Object.freeze(['grupo','projeto','oportunidade','servico','mentoria','sugestao','denuncia']);
+export const submissionTypes = Object.freeze(['grupo','projeto','oportunidade','servico','mentoria','sugestao','duvida','experiencia','denuncia']);
 export function filterProjects(category='all',query=''){
  const normalized=String(query).normalize('NFD').replace(/\p{Diacritic}/gu,'').trim().toLowerCase();
  return projects.filter(item=>(category==='all'||item.category===category)&&[item.title,item.goal,item.deliverable,item.level,item.study].join(' ').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().includes(normalized));

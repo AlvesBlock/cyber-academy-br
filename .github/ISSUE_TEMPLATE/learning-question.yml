@@ -1,0 +1,41 @@
+name: Dúvida ou experiência de aprendizagem
+description: Pergunta pública sobre um módulo ou experiência de aprendizagem autorizada.
+title: "[Aprendizagem] "
+body:
+  - type: markdown
+    attributes:
+      value: "Esta conversa é pública, exige conta GitHub e depende de moderação voluntária. Não envie dados pessoais, credenciais, evidências reais ou alvos externos. Para denúncias use o formulário privado da comunidade."
+  - type: dropdown
+    id: module
+    attributes:
+      label: Módulo
+      options:
+        - M01 — Fundamentos
+        - M02 — Redes e sistemas
+        - M03 — Identidade e Zero Trust
+        - M04 — Web e APIs
+        - M05 — Vulnerabilidades e pentest ético
+        - M06 — SOC e SIEM
+        - M07 — CTI e Purple Team
+        - M08 — DFIR
+        - M09 — DevSecOps
+        - M10 — Cloud
+        - M11 — IA
+        - M12 — Governança
+        - Geral
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Dúvida ou experiência
+      description: Explique o contexto educacional e o que deseja entender. Use apenas exemplos autorizados e sintéticos.
+    validations:
+      required: true
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Regras
+      options:
+        - label: Li o código de conduta e entendo que a publicação é pública.
+          required: true

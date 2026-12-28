@@ -33,3 +33,8 @@ Portal aberto, quatro aulas, três alertas SOC, login opcional preparado.
 - 36 novas aulas autorais, Cyber Lab com 12 investigações, 12 simulados de revisão, biblioteca externa filtrável e quatro casos documentados.
 - Cobertura real de 108 atividades, nove conquistas, barras por módulo, próximo passo e XP aditivo/idempotente.
 - Backup v1 compatível; isolamento por identidade, autenticação e comunidade preservadas; nenhuma infraestrutura paga ativada.
+
+## V2.0.1 — 28/12/2026
+- Avaliação por aula (estrelas e dificuldade), feedback contextual, pesquisa NPS/satisfação, consulta de prioridades.
+- Links diretos, compartilhamento voluntário e cartões PNG de conquistas locais.
+- Página de apresentação/SEO, questões públicas por módulo via Issues e dúvidas privadas, agregação offline; preserva conta, XP e progresso.

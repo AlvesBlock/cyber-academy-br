@@ -22,3 +22,6 @@ Hub estático de colaboração, catálogo e portfólio gerado em memória; Forms
 
 ## V2.0
 deep-content.mjs expande IDs sem remover aulas existentes. practice-content.mjs define dados sintéticos e referências; practice.mjs encapsula avaliação, cobertura e conquistas; practice-ui.mjs integra catálogo, correção e filtro local. Nenhum comando, API externa ou dependência nova. Dashboard, backup e snapshot aceitam labs/quizzes aditivamente; não representam certificação.
+
+## V2.0.1
+engagement.mjs define links canônicos, lookup de aula e agregação offline; share-ui.mjs usa navigator.share/clipboard e Canvas local sem dados pessoais. feedback.html contém os formulários estáticos detectados no deploy; feedback.mjs popula os campos por catálogo e verifica origem oficial. Não há API de telemetria, dado de identificação acadêmica no formulário ou publicação automática. Sobre.html é estático e entra no build e sitemap.

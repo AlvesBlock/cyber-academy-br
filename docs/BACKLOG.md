@@ -50,3 +50,8 @@ SUP01 (V1.3A): página pública de apoio, etapas futuras precificadas como esfor
 
 ## V1.4 Netlify Native
 Veja [NETLIFY.md](NETLIFY.md) para N01–N07, dependências, critérios de homologação e operação Free. D04, Q01 E2E real e SUP02 continuam pendentes; não se declara integração remota homologada.
+
+## V2.0.1 — experiência e engajamento
+- ENG01: avaliação por aula, satisfação, NPS, dificuldade e feedback contextual, implementados; validar captura em produção.
+- ENG02: consulta de prioridades, dúvidas privadas por módulo, template público Issues, compartilhamento de aulas e cartões de conquista; implementados. Discussions/categorias/moderação ainda dependem de configuração administrativa.
+- ENG03: apresentação da formação e relatório agregado offline de exportações revisadas; implementados. Sem estimativas de adesão, tráfego individual ou retenção; validar métricas reais após coleta consentida.

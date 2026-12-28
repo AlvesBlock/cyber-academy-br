@@ -27,3 +27,6 @@ Apelido escolhido manualmente, projeto, competências autodeclaradas, contexto, 
 - Link e templates GitHub, código de conduta e guia de contribuição; ativação real do Discussions e categorias dependem do mantenedor.
 - Teste real de envio e notificação mediante homologação, sem fabricar dados de usuários ou vagas.
 - Monitorar créditos de produção e submissões. Nenhum plano pago, banco, integração ou polling novo.
+
+## V2.0.1
+Dúvidas por módulo e experiências podem ser enviadas em privado para revisão. Template público learning-question.yml permite conversa em GitHub Issues, com conta GitHub própria e consentimento para publicação pública. Não equivale a chat ou fórum integrado. Denúncias continuam privadas. Discussions ainda requer ativação administrativa e categorias; não declarar fórum operacional sem confirmação. Prioridades são consulta privada via feedback.html; não há votação única nem resultado público automático.

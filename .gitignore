@@ -3,3 +3,8 @@ dist/
 .netlify/
 .env
 .env.*
+
+# Exports privados de formulários (guardar fora do repositório)
+engagement-exports/
+*.private.csv
+*.private.json

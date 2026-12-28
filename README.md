@@ -25,3 +25,6 @@ Login Google/GitHub confirmado pelo mantenedor. [Comunidade](https://cyber-acade
 
 ## V2.0 — aprendizagem ativa
 69 aulas, 12 missões de orçamento, 12 casos investigativos sintéticos e 12 simulados de cinco questões, SOC com três alertas, diagnóstico em três níveis, cobertura de 108 atividades e nove conquistas. Biblioteca curada de 16 referências e quatro casos documentados. A plataforma continua aberta, com progresso local, login social opcional e backup. Não há infraestrutura vulnerável hospedada, certificação ou promessa de 360h já entregues. Consulte [especificação](docs/SPEC_V2.0.md) e [laboratórios](docs/LABS.md).
+
+## V2.0.1 — participação e engajamento
+Avaliação de aula, dificuldade, relato contextual, pesquisa NPS/satisfação, consulta de prioridades, compartilhamento de aulas e badges (cartões PNG locais), [apresentação da formação](https://cyber-academy-br.netlify.app/sobre.html), dúvidas por módulo via formulário privado e template de Issue público. Relatório agregado offline de exportações revisadas; sem rastreador, banco ou identidade no feedback. Ver [SPEC_V2.0.1](docs/SPEC_V2.0.1.md).
