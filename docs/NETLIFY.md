@@ -33,3 +33,6 @@ Referências oficiais: https://docs.netlify.com/build/data-and-storage/netlify-d
 
 ## Evidências locais
 Build, gate curricular/avaliativo e 28 testes unitários passaram. E2E Chromium local bloqueado pelo executável ausente (/usr/lib/chromium/chromium); não homologado. Testar em deploy com dispositivo real.
+
+## V2.0.2 — Cache de versões
+O smoke no alias principal detectou HTML novo com JavaScript antigo retido no navegador. Entradas app.mjs, style.css e dependência practice-ui.mjs recebem query de versão compatível com Pages. Assets não versionados devem revalidar no navegador; o CDN continua com invalidação automática por deploy. Não limpar localStorage (progresso). Em releases futuras incrementar o identificador das entradas e dependências alteradas, validar em navegador com versão anterior no cache.

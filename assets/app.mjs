@@ -4,7 +4,7 @@ import {renderShelf,relatedTerms,renderGlossary,renderSearch} from './study-ui.m
 import {types} from './search.mjs';
 import {findLesson,lessonFeedbackUrl} from './engagement.mjs';
 import {shareLesson} from './share-ui.mjs';
-import {initPractice,renderLibrary} from './practice-ui.mjs';
+import {initPractice,renderLibrary} from './practice-ui.mjs?v=2.0.2';
 import {coverage,moduleProgress} from './practice.mjs';
 import {modules,tracks,lessons,games,alerts} from './content.mjs';
 import {loadProgress,complete,score} from './progress.mjs';
