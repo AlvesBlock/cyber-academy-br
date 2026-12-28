@@ -11,3 +11,6 @@
 Simulados reutilizam 60 perguntas de aulas, são revisão e não exames inéditos. Casos reais são leituras guiadas, não reconstrução técnica. A prática em VMs, containers e ferramentas reais depende de instalação isolada autorizada. Não há equivalência acadêmica formal, medição das 360h, avaliação humana, ranking global ou certificação. Banco e credenciais verificáveis são etapas futuras.
 ## Gates
 Build, validação curricular, testes de unidade/API, sintaxe e navegador. Documentar falhas técnicas de execução, não confundir testes locais com homologação de OAuth ou laboratórios externos.
+
+### Evidência de homologação
+37 testes automatizados aprovados; build e validate aprovados. Produção Netlify: caso M01 3/3, filtro BACKUP, +200 XP e persistência após reload, simulado M01 5/5, total +300 XP, 9 conquistas exibidas, filtro da biblioteca Web retornou 3 referências. Chromium local não iniciou (binário ausente); teste de viewport mobile e OAuth completo continuam pendentes. Não foram testados laboratórios externos, nem escrita remota.
