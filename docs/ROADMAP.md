@@ -8,8 +8,8 @@ Backlog executável: [BACKLOG.md](BACKLOG.md). Arquitetura e limites: [ARCHITECT
 | 1.2 | 3 diagnósticos, 60 questões, histórico local e correção | Entregue |
 | 1.3A | Minha evolução, identidade local, importação visitor consentida, erros de login | Implementação local; integração real pendente |
 | 1.3B | Identidade local; estratégia Firebase/Sheets substituída por Netlify Native | Incorporado à V1.4 |
-| 1.4 | Netlify Native, backup, API de sincronização, feedback, SEO, segurança | Código implementado; Identity, banco e E2E pendentes |
-| 1.5 | Comunidade e colaboração | Planejado |
+| 1.4 | Netlify Native, backup, API de sincronização, feedback, SEO, segurança | Identity Google/GitHub confirmados pelo mantenedor; banco e E2E completos pendentes |
+| 1.5 | Comunidade, grupos propostos, projetos, portfólio local e oportunidades moderadas | Portal implementado; fórum, revisão e grupos reais pendentes |
 | 2.0 | Currículo aprofundado, jogos específicos, laboratórios isolados e projetos | Planejado |
 | 2.1 | Certificação própria verificável, exames privados e prática | Planejado |
 | 2.2 | Carreira, portfólio, oportunidades, PWA | Planejado |

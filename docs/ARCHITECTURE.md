@@ -16,3 +16,6 @@ Dashboard em assets/dashboard.mjs deriva métricas a partir do catálogo e do es
 
 ## V1.4
 Netlify publica somente dist com build allowlist e bundle Identity; Pages serve raiz com adaptador de contingência. API server-side isolada em netlify/functions, sem provisionamento de banco nesta release. Feedback, canonical/SEO e headers nativos. Ver [NETLIFY.md](NETLIFY.md).
+
+## V1.5
+Hub estático de colaboração, catálogo e portfólio gerado em memória; Forms recebe propostas privadas, moderação manual e publicação editorial somente com consentimento. Fórum por link externo, ativação administrativa pendente. Não há novos serviços ou persistência centralizada.

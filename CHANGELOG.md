@@ -24,3 +24,7 @@ Portal aberto, quatro aulas, três alertas SOC, login opcional preparado.
 ## V1.4 — 27/12/2026
 - Build Netlify, Identity SDK com provedores dinâmicos, backup portátil, API de progresso desativada por padrão, feedback, SEO, headers, docs e gates.
 - Nenhum banco provisionado; homologação OAuth, feedback e persistência remota ainda dependem das configurações/testes descritos no manual.
+
+## V1.5 — 27/12/2026
+- Login social Google/GitHub confirmado pelo mantenedor. Portal de comunidade, cinco grupos propostos, seis projetos, filtros, portfólio exportável, mural editorial e formulário moderado de colaboração/denúncia.
+- Governança, código de conduta, contribuição e issue template. Sem banco novo; Discussions, envios reais e administração centralizada ainda têm gates.

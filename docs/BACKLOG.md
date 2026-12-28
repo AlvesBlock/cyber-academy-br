@@ -1,5 +1,5 @@
 # Backlog diretor — Cyber Academy Brasil
-Estado em 27/12/2026: V1.4 Netlify Native implementada com gates externos pendentes (NETLIFY.md). Este backlog é a fonte de prioridades; o roadmap é a visão de releases. Dependências externas e critérios abaixo devem ser satisfeitos antes de anunciar cada entrega. A versão final significa maturidade operacional, não fim da manutenção.
+Estado em 27/12/2026: V1.5 comunidade inicial implementada; login Google/GitHub confirmado pelo mantenedor; banco e moderação/fórum externos ainda com gates pendentes. Este backlog é a fonte de prioridades; o roadmap é a visão de releases. Dependências externas e critérios abaixo devem ser satisfeitos antes de anunciar cada entrega. A versão final significa maturidade operacional, não fim da manutenção.
 
 ## Princípios
 - Curso aberto, gratuito, PT-BR, sem login obrigatório para ler; conta necessária para experiências persistentes e credenciais.
@@ -11,15 +11,15 @@ Estado em 27/12/2026: V1.4 Netlify Native implementada com gates externos penden
 | ID | Release | Prioridade | Escopo e critério de aceite | Dependência | Estado |
 |---|---|---|---|---|---|
 | I01 | 1.3A | P0 | Minha evolução: módulos, XP, SOC, histórico e competências reais por identidade; sem dados fictícios; teste de agregação e preservação | V1.2 | Implementado localmente |
-| I02 | 1.3A | P0 | Login preparado: estados, cancelamento, bloqueio de popup, colisão de conta e importação explícita de progresso de visitante; sem fusão de provas | V1.2 | Implementado; login real pendente |
-| I03 | 1.3B | P0 | Configurar Firebase Google/GitHub, domínio e sessão; testar ambos os provedores em mobile/desktop, refresh, logout, colisão e isolamento | I02, console do mantenedor | Substituído por N02; ativação manual pendente |
+| I02 | 1.3A | P0 | Login preparado: estados, cancelamento, bloqueio de popup, colisão de conta e importação explícita de progresso de visitante; sem fusão de provas | V1.2 | Implementado; provedores confirmados pelo mantenedor |
+| I03 | 1.3B | P0 | Configurar Firebase Google/GitHub, domínio e sessão; testar ambos os provedores em mobile/desktop, refresh, logout, colisão e isolamento | I02, console do mantenedor | Substituído por N02; ambos provedores confirmados pelo mantenedor; testes de sessão adicionais pendentes |
 | D01 | 1.3B | P0 | Spike Sheets/Apps Script: planilha privada, autenticador server-side verificado, CORS/redirect, cotas, restrições de contas, concorrência e logs redigidos; negar token inválido, expirado, revogado e outro projeto; nenhum acesso cruzado | I03 | Planejado |
 | D02 | 1.4 | P0 | API de progresso versionada, união idempotente por ID, revisão e conflitos; teste em dois dispositivos e offline; não aceitar UID do cliente | N02 | Implementado localmente; banco desativado |
 | D03 | 1.4 | P0 | Histórico e rascunhos diagnósticos sincronizados, verificação de esquema e limites; histórico local migrado com consentimento; provas continuam autodeclaradas | D02 | Histórico implementado; rascunhos remotos pendentes |
 | D04 | 1.4 | P0 | Administração restrita, exportação/exclusão, retenção, backup e restauração ensaiada; autorização por servidor, trilha de auditoria e política de privacidade | D02 | Planejado |
 | Q01 | 1.4 | P0 | E2E mobile/desktop, teclado, leitor de tela, falhas de rede e regressões em CI; revisão de dependências e proteção de dados | I03 | Planejado |
-| C01 | 1.5 | P1 | GitHub Discussions com categorias, código de conduta, moderação e denúncias; integração por link, login GitHub separado quando necessário | I03 | Planejado |
-| C02 | 1.5 | P1 | Perfil público opt-in, portfólio autorizado, grupos e projetos colaborativos; remoção/denúncias e proteção de dados | D04,C01 | Planejado |
+| C01 | 1.5 | P1 | GitHub Discussions com categorias, código de conduta, moderação e denúncias; integração por link, login GitHub separado quando necessário | I03 | Portal/regras implementados; ativação Discussions e categorias pendentes |
+| C02 | 1.5 | P1 | Perfil público opt-in, portfólio autorizado, grupos e projetos colaborativos; remoção/denúncias e proteção de dados | D04,C01 | Grupos propostos, portfólio privado, propostas e denúncias implementados; perfil público centralizado e operação pendentes |
 | E01 | 2.0 | P1 | Aprofundar M02: redes e sistemas, arquitetura, diagnóstico em dados sintéticos, exercícios e laboratório isolado com rubrica | V1.2 | Planejado |
 | E02 | 2.0 | P1 | M03: identidade, criptografia, Zero Trust; exercícios e configuração de ambiente de teste | E01 | Planejado |
 | E03 | 2.0 | P1 | M04–M05: Web/API, vulnerabilidades, análise, evidências, remediação e reteste; labs Juice Shop/crAPI locais autorizados; revisão de licença | E02 | Planejado |
@@ -39,6 +39,8 @@ Estado em 27/12/2026: V1.4 Netlify Native implementada com gates externos penden
 | A01 | 4.0 | P1 | Tutor IA com referências curriculares, feedback e recomendação; não enviar dados pessoais, gabaritos privados ou logs sensíveis; avaliações de qualidade, segurança e custo | E07,D04 | Planejado |
 | A02 | 4.0 | P1 | Aprendizagem adaptativa, avaliação de eficácia, revisão humana e controles de uso; alternativa sem IA sempre disponível | A01,K02 | Planejado |
 | F01 | 4.0 | P0 | Auditoria final técnica/pedagógica, restauração, privacidade, acessibilidade, segurança, captação de feedback e manutenção; não anunciar equivalência formal | Q01,K03,S03,A02 | Planejado |
+
+C03 (V1.5): mural editorial vazio até aprovação, captação privada de oportunidades e serviços, fonte pública verificada; implementado, submissão e revisão real pendentes. D04 continua necessário para perfil público e administração centralizada.
 
 ## Defesa da ordem
 Identidade → validação do transporte e armazenamento → sincronização → operação/comunidade → profundidade prática → credencial confiável → carreiras → escala e IA. Desenvolvimento de conteúdo pode avançar em paralelo sem depender de conta. Não iniciar cobrança ou marketplace em Pages. Releases não têm prazo fictício; o aceite e os recursos determinam a promoção.

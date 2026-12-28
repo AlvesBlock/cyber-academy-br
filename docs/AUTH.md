@@ -21,3 +21,6 @@ Fontes: https://firebase.google.com/docs/auth/web/google-signin ; https://fireba
 
 ## V1.4 — decisão atual
 Netlify Identity é o provedor principal, SDK oficial 2.0.1, consulta de configurações e callback OAuth. Ativação manual e teste real em [NETLIFY.md](NETLIFY.md). Firebase permanece opcional na contingência. Prefixo de identidade netlify: evita colisão com UIDs históricos.
+
+### Homologação inicial
+27/12/2026: o mantenedor confirmou login Google e GitHub no deploy e apresentou conta conectada no Android, com duas identidades distintas no dashboard. Testes completos de refresh, logout, falhas e isolamento remoto seguem pendentes. Nenhum dado de conta foi versionado.

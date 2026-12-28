@@ -1,0 +1,37 @@
+name: Proposta técnica ou educacional
+description: Proponha melhorias de código, currículo ou documentação.
+title: "[Contribuição] "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues são públicas. Não envie dados pessoais, segredos, denúncias ou vulnerabilidades reais. Use o canal indicado em SECURITY.md ou o formulário privado da comunidade."
+  - type: dropdown
+    id: category
+    attributes:
+      label: Área
+      options:
+        - Conteúdo e exercícios
+        - Interface e acessibilidade
+        - Código e testes
+        - Documentação
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Proposta e benefício esperado
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Critério de aceite e fontes permitidas
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Conduta
+      options:
+        - label: Li o código de conduta e não incluí dados pessoais, segredos ou evidências não autorizadas.
+          required: true

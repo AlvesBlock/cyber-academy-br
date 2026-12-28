@@ -22,3 +22,5 @@
 - Sustentabilidade: testar somas e valores, manter apoio voluntário separado de serviços externos, não criar checkout Pages; confirmar recebedor/payload Pix antes de gerar QR. Nunca afirmar arrecadação sem evidência. Atualizar SUSTAINABILITY.md.
 
 - V1.4: npm ci, npm run build, npm run validate, npm test; verificar allowlist dist, modelo de sincronização, origem, UID server-side, limite e gate de créditos. Não ativar banco automaticamente; verificar deploy e Forms reais, OAuth manual.
+
+- V1.5: catálogo editorial estável, grupos sem contagens fictícias, propostas privadas, denúncias não publicáveis, portfólio sem armazenamento/envio, fallback Pages e moderação humana. Ver docs/SPEC_V1.5.md e docs/COMMUNITY.md.

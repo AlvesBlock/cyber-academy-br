@@ -19,3 +19,6 @@ Apoio voluntário: [contribuir.html](contribuir.html) e [SUSTAINABILITY.md](docs
 
 ## V1.4 — Netlify Native
 Site principal: https://cyber-academy-br.netlify.app/; Pages é contingência. Build: npm ci, npm run build, npm run validate, npm test. Inclui backup/importação, Identity preparado, feedback, SEO e headers. A API de sincronização está desativada sem banco autorizado. Consulte [operação Netlify Free](docs/NETLIFY.md) e [lançamento](docs/LAUNCH.md).
+
+## V1.5 — comunidade e colaboração
+Login Google/GitHub confirmado pelo mantenedor. [Comunidade](https://cyber-academy-br.netlify.app/comunidade.html): grupos propostos, projetos, portfólio de aprendizagem exportável, propostas privadas e oportunidades revisadas. [Contribua](CONTRIBUTING.md), consulte [código de conduta](CODE_OF_CONDUCT.md) e [operação de comunidade](docs/COMMUNITY.md). GitHub Discussions requer ativação; não há banco novo ou perfil público automático.
